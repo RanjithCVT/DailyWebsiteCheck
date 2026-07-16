@@ -192,7 +192,9 @@ def test_all_websites(websites, settings, logger, report_store):
             )
             context = await browser.new_context(ignore_https_errors=True)
             try:
-                semaphore = asyncio.Semaphore(max(1, int(settings["max_concurrency"])))
+                requested_concurrency = int(settings["max_concurrency"])
+                effective_concurrency = len(websites) if requested_concurrency <= 0 else min(requested_concurrency, len(websites))
+                semaphore = asyncio.Semaphore(max(1, effective_concurrency))
 
                 async def _run_one(site: dict[str, Any]) -> dict[str, Any]:
                     async with semaphore:

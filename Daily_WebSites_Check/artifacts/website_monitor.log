@@ -1,153 +1,144 @@
-2026-07-16 03:02:43,811 | INFO | PASS | HomeStarPro | https://www.homestarpro.com/
-2026-07-16 03:02:58,107 | INFO | PASS | Service_Channel_LIVE | https://login.servicechannel.com/
-2026-07-16 03:03:00,972 | INFO | PASS | SB_HostDry | http://sandbox.hostdry.com/
-2026-07-16 03:03:01,300 | INFO | PASS | LIVE_AHFP_LCMS | https://lcms.aheadforprofits.com/login
-2026-07-16 03:03:10,637 | INFO | PASS | Terminal 68  | https://terminal68.com/
-2026-07-16 03:03:10,644 | INFO | PASS | HD_ADMIN_SB | http://sb.hostdry.com/hd-admin/sign-in
-2026-07-16 03:03:10,700 | INFO | PASS | SB_AHFP_LCMS | http://sb2.aheadforprofits.com/angular19/login
-2026-07-16 03:03:10,706 | INFO | PASS | HD_ADMIN_LIVE | https://hostdry.com/hd-admin/sign-in
-2026-07-16 03:03:10,732 | INFO | PASS | CRE_SB  | http://sb2.connectedservices.com/sign-in
-2026-07-16 03:03:10,738 | INFO | PASS | AHFP_OLD_SITE | https://portal.aheadforprofits.com/AHFPWEB/#/login
-2026-07-16 03:03:10,815 | INFO | PASS | Racine | http://time.racineintl.com/sign-in
-2026-07-16 03:03:10,829 | INFO | PASS | Connected_Money | https://www.connectedmoney.com/solutions
-2026-07-16 03:03:11,200 | INFO | PASS | Connected Ventures | https://connectedventures.net/
-2026-07-16 03:03:12,611 | INFO | PASS | Connected Commerce | https://connectedcommerce.net/
-2026-07-16 03:03:18,031 | INFO | PASS | Cart_Nissco | https://cart.nissco.com/
-2026-07-16 03:03:18,052 | INFO | PASS | CRE_LIVE  | https://ivr.connectedservices.com/sign-in
-2026-07-16 03:03:18,652 | INFO | PASS | Nissco_Main_Live | https://nissco.com/login
-2026-07-16 03:03:18,748 | INFO | PASS | Vonschrader | https://www.vonschrader.com/
-2026-07-16 03:03:18,757 | INFO | PASS | Nissco_Main_SB | http://sandbox.nissco.com/angular13/login
-2026-07-16 03:03:19,289 | INFO | PASS | ConnectedServices | https://www.connectedservices.com/
-2026-07-16 03:03:19,666 | INFO | PASS | HostDry_LIVE | https://hostdry.com/
-2026-07-16 03:03:19,861 | INFO | PASS | HostDry_SB | http://sb.hostdry.com/
-2026-07-16 03:03:19,865 | INFO | PASS | Service_Channel_SB | https://sb2login.servicechannel.com/
-2026-07-16 03:03:33,540 | INFO | PASS | LIVE_NISSCO_EVENT | https://events.nissco.com/home
-2026-07-16 03:03:36,004 | INFO | PASS | SB_NISSCO_EVENT | https://events.nissco.com/demo/home
-2026-07-16 03:07:50,666 | INFO | PASS | HomeStarPro | https://www.homestarpro.com/
-2026-07-16 03:08:04,784 | INFO | PASS | HostDry_SB | http://sb.hostdry.com/
-2026-07-16 03:08:04,900 | INFO | PASS | Connected_Money | https://www.connectedmoney.com/solutions
-2026-07-16 03:08:05,512 | INFO | PASS | HD_ADMIN_SB | http://sb.hostdry.com/hd-admin/sign-in
-2026-07-16 03:08:05,589 | INFO | PASS | HD_ADMIN_LIVE | https://hostdry.com/hd-admin/sign-in
-2026-07-16 03:08:06,834 | INFO | PASS | Connected Commerce | https://connectedcommerce.net/
-2026-07-16 03:08:06,841 | INFO | PASS | Service_Channel_SB | https://sb2login.servicechannel.com/
-2026-07-16 03:08:06,890 | INFO | PASS | SB_AHFP_LCMS | http://sb2.aheadforprofits.com/angular19/login
-2026-07-16 03:08:06,904 | INFO | PASS | Cart_Nissco | https://cart.nissco.com/
-2026-07-16 03:08:08,984 | INFO | PASS | Service_Channel_LIVE | https://login.servicechannel.com/
-2026-07-16 03:08:09,098 | INFO | PASS | HostDry_LIVE | https://hostdry.com/
-2026-07-16 03:08:11,054 | INFO | PASS | Vonschrader | https://www.vonschrader.com/
-2026-07-16 03:08:11,292 | INFO | PASS | LIVE_AHFP_LCMS | https://lcms.aheadforprofits.com/login
-2026-07-16 03:08:12,960 | INFO | PASS | CRE_SB  | http://sb2.connectedservices.com/sign-in
-2026-07-16 03:08:12,973 | INFO | PASS | CRE_LIVE  | https://ivr.connectedservices.com/sign-in
-2026-07-16 03:08:12,980 | INFO | PASS | Nissco_Main_Live | https://nissco.com/login
-2026-07-16 03:08:13,156 | INFO | PASS | Connected Ventures | https://connectedventures.net/
-2026-07-16 03:08:19,165 | INFO | PASS | Nissco_Main_SB | http://sandbox.nissco.com/angular13/login
-2026-07-16 03:08:20,465 | INFO | PASS | SB_NISSCO_EVENT | https://events.nissco.com/demo/home
-2026-07-16 03:08:20,573 | INFO | PASS | LIVE_NISSCO_EVENT | https://events.nissco.com/home
-2026-07-16 03:08:20,582 | INFO | PASS | SB_HostDry | http://sandbox.hostdry.com/
-2026-07-16 03:08:21,208 | INFO | PASS | Terminal 68  | https://terminal68.com/
-2026-07-16 03:08:21,411 | INFO | PASS | ConnectedServices | https://www.connectedservices.com/
-2026-07-16 03:08:27,895 | INFO | PASS | AHFP_OLD_SITE | https://portal.aheadforprofits.com/AHFPWEB/#/login
-2026-07-16 03:08:28,060 | INFO | PASS | Racine | http://time.racineintl.com/sign-in
-2026-07-16 03:14:48,311 | INFO | PASS | HomeStarPro | https://www.homestarpro.com/
-2026-07-16 03:15:18,253 | INFO | PASS | CRE_SB  | http://sb2.connectedservices.com/sign-in
-2026-07-16 03:15:22,525 | INFO | PASS | Service_Channel_SB | https://sb2login.servicechannel.com/
-2026-07-16 03:15:22,525 | INFO | PASS | HD_ADMIN_SB | http://sb.hostdry.com/hd-admin/sign-in
-2026-07-16 03:15:26,005 | INFO | PASS | Connected_Money | https://www.connectedmoney.com/solutions
-2026-07-16 03:15:26,042 | INFO | PASS | Connected Ventures | https://connectedventures.net/
-2026-07-16 03:15:26,529 | INFO | PASS | Vonschrader | https://www.vonschrader.com/
-2026-07-16 03:15:28,736 | INFO | PASS | Cart_Nissco | https://cart.nissco.com/
-2026-07-16 03:15:29,182 | INFO | PASS | HostDry_LIVE | https://hostdry.com/
-2026-07-16 03:15:29,215 | INFO | PASS | Connected Commerce | https://connectedcommerce.net/
-2026-07-16 03:15:29,221 | INFO | PASS | Racine | http://time.racineintl.com/sign-in
-2026-07-16 03:15:29,232 | INFO | PASS | SB_AHFP_LCMS | http://sb2.aheadforprofits.com/angular19/login
-2026-07-16 03:15:31,941 | INFO | PASS | AHFP_OLD_SITE | https://portal.aheadforprofits.com/AHFPWEB/#/login
-2026-07-16 03:15:34,054 | INFO | PASS | Service_Channel_LIVE | https://login.servicechannel.com/
-2026-07-16 03:15:34,530 | INFO | PASS | HostDry_SB | http://sb.hostdry.com/
-2026-07-16 03:15:34,540 | INFO | PASS | Nissco_Main_Live | https://nissco.com/login
-2026-07-16 03:15:34,548 | INFO | PASS | LIVE_AHFP_LCMS | https://lcms.aheadforprofits.com/login
-2026-07-16 03:15:36,746 | INFO | PASS | Nissco_Main_SB | http://sandbox.nissco.com/angular13/login
-2026-07-16 03:15:36,751 | INFO | PASS | ConnectedServices | https://www.connectedservices.com/
-2026-07-16 03:15:37,412 | INFO | PASS | SB_HostDry | http://sandbox.hostdry.com/
-2026-07-16 03:15:45,858 | INFO | PASS | CRE_LIVE  | https://ivr.connectedservices.com/sign-in
-2026-07-16 03:15:45,869 | INFO | PASS | Terminal 68  | https://terminal68.com/
-2026-07-16 03:15:46,124 | INFO | PASS | LIVE_NISSCO_EVENT | https://events.nissco.com/home
-2026-07-16 03:15:50,645 | INFO | PASS | SB_NISSCO_EVENT | https://events.nissco.com/demo/home
-2026-07-16 03:15:56,595 | ERROR | FAIL | HD_ADMIN_LIVE | https://hostdry.com/hd-admin/sign-in | Page.fill: Timeout 60000ms exceeded.
+2026-07-16 06:36:35,157 | INFO | ------------------------------------------------------------------------------------------------------------------------
+2026-07-16 06:36:40,704 | INFO | PASS | HomeStarPro | https://www.homestarpro.com/
+2026-07-16 06:36:45,680 | INFO | PASS | CRE_SB  | http://sb2.connectedservices.com/sign-in
+2026-07-16 06:36:48,889 | INFO | PASS | Connected_Money | https://www.connectedmoney.com/solutions
+2026-07-16 06:36:49,070 | INFO | PASS | CRE_LIVE  | https://ivr.connectedservices.com/sign-in
+2026-07-16 06:36:51,304 | INFO | PASS | Vonschrader | https://www.vonschrader.com/
+2026-07-16 06:36:51,796 | INFO | PASS | Nissco_Main_Live | https://nissco.com/login
+2026-07-16 06:36:54,831 | INFO | PASS | Service_Channel_SB | https://sb2login.servicechannel.com/
+2026-07-16 06:37:01,696 | INFO | PASS | ConnectedServices | https://www.connectedservices.com/
+2026-07-16 06:37:02,229 | INFO | PASS | HD_ADMIN_SB | http://sb.hostdry.com/hd-admin/sign-in
+2026-07-16 06:37:03,341 | INFO | PASS | Racine | http://time.racineintl.com/sign-in
+2026-07-16 06:37:15,241 | INFO | PASS | Nissco_Main_SB | http://sandbox.nissco.com/angular13/login
+2026-07-16 06:37:23,144 | INFO | PASS | HostDry_SB | http://sb.hostdry.com/
+2026-07-16 06:37:23,321 | INFO | PASS | HD_ADMIN_LIVE | https://hostdry.com/hd-admin/sign-in
+2026-07-16 06:37:23,323 | INFO | PASS | HostDry_LIVE | https://hostdry.com/
+2026-07-16 06:37:29,764 | INFO | PASS | Cart_Nissco | https://cart.nissco.com/
+2026-07-16 06:37:29,918 | INFO | PASS | LIVE_AHFP_LCMS | https://lcms.aheadforprofits.com/login
+2026-07-16 06:37:31,348 | INFO | PASS | AHFP_OLD_SITE | https://portal.aheadforprofits.com/AHFPWEB/#/login
+2026-07-16 06:37:31,978 | INFO | PASS | SB_AHFP_LCMS | http://sb2.aheadforprofits.com/angular19/login
+2026-07-16 06:37:36,270 | INFO | PASS | SB_NISSCO_EVENT | https://events.nissco.com/demo/home
+2026-07-16 06:37:44,244 | INFO | PASS | LIVE_NISSCO_EVENT | https://events.nissco.com/home
+2026-07-16 06:37:44,846 | INFO | PASS | Terminal 68  | https://terminal68.com/
+2026-07-16 06:37:49,343 | INFO | PASS | Connected Commerce | https://connectedcommerce.net/
+2026-07-16 06:37:50,786 | INFO | PASS | Connected Ventures | https://connectedventures.net/
+2026-07-16 06:37:56,884 | INFO | PASS | Service_Channel_LIVE | https://login.servicechannel.com/
+2026-07-16 06:38:01,129 | INFO | PASS | SB_HostDry | http://sandbox.hostdry.com/
+2026-07-16 06:38:14,318 | INFO | ------------------------------------------------------------------------------------------------------------------------
+2026-07-16 06:38:19,425 | INFO | PASS | HomeStarPro | https://www.homestarpro.com/
+2026-07-16 06:38:29,533 | INFO | PASS | CRE_SB  | http://sb2.connectedservices.com/sign-in
+2026-07-16 06:38:29,582 | INFO | PASS | Connected_Money | https://www.connectedmoney.com/solutions
+2026-07-16 06:38:29,625 | INFO | PASS | Vonschrader | https://www.vonschrader.com/
+2026-07-16 06:38:30,764 | INFO | PASS | CRE_LIVE  | https://ivr.connectedservices.com/sign-in
+2026-07-16 06:38:35,037 | INFO | PASS | Nissco_Main_Live | https://nissco.com/login
+2026-07-16 06:38:35,660 | INFO | PASS | Service_Channel_SB | https://sb2login.servicechannel.com/
+2026-07-16 06:38:46,342 | INFO | PASS | Racine | http://time.racineintl.com/sign-in
+2026-07-16 06:38:46,536 | INFO | PASS | ConnectedServices | https://www.connectedservices.com/
+2026-07-16 06:38:46,918 | INFO | PASS | HD_ADMIN_SB | http://sb.hostdry.com/hd-admin/sign-in
+2026-07-16 06:38:53,326 | INFO | PASS | Nissco_Main_SB | http://sandbox.nissco.com/angular13/login
+2026-07-16 06:39:00,842 | INFO | PASS | HD_ADMIN_LIVE | https://hostdry.com/hd-admin/sign-in
+2026-07-16 06:39:03,717 | INFO | PASS | HostDry_LIVE | https://hostdry.com/
+2026-07-16 06:39:05,033 | INFO | PASS | HostDry_SB | http://sb.hostdry.com/
+2026-07-16 06:39:07,782 | INFO | PASS | Cart_Nissco | https://cart.nissco.com/
+2026-07-16 06:39:09,864 | INFO | PASS | AHFP_OLD_SITE | https://portal.aheadforprofits.com/AHFPWEB/#/login
+2026-07-16 06:39:14,602 | INFO | PASS | LIVE_AHFP_LCMS | https://lcms.aheadforprofits.com/login
+2026-07-16 06:39:15,682 | INFO | PASS | SB_AHFP_LCMS | http://sb2.aheadforprofits.com/angular19/login
+2026-07-16 06:39:16,816 | INFO | PASS | SB_NISSCO_EVENT | https://events.nissco.com/demo/home
+2026-07-16 06:39:16,954 | INFO | PASS | LIVE_NISSCO_EVENT | https://events.nissco.com/home
+2026-07-16 06:39:19,165 | INFO | PASS | Connected Ventures | https://connectedventures.net/
+2026-07-16 06:39:19,793 | INFO | PASS | Connected Commerce | https://connectedcommerce.net/
+2026-07-16 06:39:26,439 | INFO | PASS | SB_HostDry | http://sandbox.hostdry.com/
+2026-07-16 06:39:29,413 | INFO | PASS | Service_Channel_LIVE | https://login.servicechannel.com/
+2026-07-16 06:39:33,805 | INFO | PASS | Terminal 68  | https://terminal68.com/
+2026-07-16 06:40:51,510 | INFO | ------------------------------------------------------------------------------------------------------------------------
+2026-07-16 06:40:59,271 | INFO | PASS | HomeStarPro | https://www.homestarpro.com/
+2026-07-16 06:41:18,940 | INFO | PASS | HD_ADMIN_LIVE | https://hostdry.com/hd-admin/sign-in
+2026-07-16 06:41:19,906 | INFO | PASS | HD_ADMIN_SB | http://sb.hostdry.com/hd-admin/sign-in
+2026-07-16 06:41:19,975 | INFO | PASS | Connected Commerce | https://connectedcommerce.net/
+2026-07-16 06:41:25,184 | INFO | PASS | LIVE_AHFP_LCMS | https://lcms.aheadforprofits.com/login
+2026-07-16 06:41:26,705 | INFO | PASS | Cart_Nissco | https://cart.nissco.com/
+2026-07-16 06:41:37,289 | INFO | PASS | Connected_Money | https://www.connectedmoney.com/solutions
+2026-07-16 06:41:37,368 | INFO | PASS | CRE_SB  | http://sb2.connectedservices.com/sign-in
+2026-07-16 06:41:37,455 | INFO | PASS | Service_Channel_SB | https://sb2login.servicechannel.com/
+2026-07-16 06:41:37,468 | INFO | PASS | Nissco_Main_SB | http://sandbox.nissco.com/angular13/login
+2026-07-16 06:41:37,802 | INFO | PASS | HostDry_SB | http://sb.hostdry.com/
+2026-07-16 06:41:38,109 | INFO | PASS | Connected Ventures | https://connectedventures.net/
+2026-07-16 06:41:38,524 | INFO | PASS | HostDry_LIVE | https://hostdry.com/
+2026-07-16 06:41:47,229 | INFO | PASS | Terminal 68  | https://terminal68.com/
+2026-07-16 06:41:47,391 | INFO | PASS | Service_Channel_LIVE | https://login.servicechannel.com/
+2026-07-16 06:41:47,452 | INFO | PASS | Vonschrader | https://www.vonschrader.com/
+2026-07-16 06:41:47,700 | INFO | PASS | ConnectedServices | https://www.connectedservices.com/
+2026-07-16 06:41:48,011 | INFO | PASS | SB_HostDry | http://sandbox.hostdry.com/
+2026-07-16 06:41:51,626 | INFO | PASS | Nissco_Main_Live | https://nissco.com/login
+2026-07-16 06:41:51,634 | INFO | PASS | SB_AHFP_LCMS | http://sb2.aheadforprofits.com/angular19/login
+2026-07-16 06:41:51,641 | INFO | PASS | Racine | http://time.racineintl.com/sign-in
+2026-07-16 06:41:52,096 | INFO | PASS | CRE_LIVE  | https://ivr.connectedservices.com/sign-in
+2026-07-16 06:42:11,958 | INFO | PASS | AHFP_OLD_SITE | https://portal.aheadforprofits.com/AHFPWEB/#/login
+2026-07-16 06:42:12,488 | ERROR | FAIL | SB_NISSCO_EVENT | https://events.nissco.com/demo/home | Page.goto: Timeout 60000ms exceeded.
 Call log:
-  - waiting for locator("input[placeholder='Email or Phone']")
+  - navigating to "https://events.nissco.com/demo/home", waiting until "domcontentloaded"
 
-2026-07-16 03:17:21,185 | INFO | PASS | HomeStarPro | https://www.homestarpro.com/
-2026-07-16 03:17:35,579 | INFO | PASS | HD_ADMIN_SB | http://sb.hostdry.com/hd-admin/sign-in
-2026-07-16 03:17:37,721 | INFO | PASS | SB_AHFP_LCMS | http://sb2.aheadforprofits.com/angular19/login
-2026-07-16 03:17:42,043 | INFO | PASS | Service_Channel_LIVE | https://login.servicechannel.com/
-2026-07-16 03:17:42,124 | INFO | PASS | Nissco_Main_SB | http://sandbox.nissco.com/angular13/login
-2026-07-16 03:17:42,501 | INFO | PASS | CRE_LIVE  | https://ivr.connectedservices.com/sign-in
-2026-07-16 03:17:43,467 | INFO | PASS | CRE_SB  | http://sb2.connectedservices.com/sign-in
-2026-07-16 03:17:43,606 | INFO | PASS | Connected Commerce | https://connectedcommerce.net/
-2026-07-16 03:17:44,604 | INFO | PASS | Connected Ventures | https://connectedventures.net/
-2026-07-16 03:17:44,888 | INFO | PASS | Connected_Money | https://www.connectedmoney.com/solutions
-2026-07-16 03:17:44,940 | INFO | PASS | Cart_Nissco | https://cart.nissco.com/
-2026-07-16 03:17:47,401 | INFO | PASS | Vonschrader | https://www.vonschrader.com/
-2026-07-16 03:17:47,576 | INFO | PASS | HostDry_LIVE | https://hostdry.com/
-2026-07-16 03:17:47,655 | INFO | PASS | HostDry_SB | http://sb.hostdry.com/
-2026-07-16 03:17:49,720 | INFO | PASS | SB_HostDry | http://sandbox.hostdry.com/
-2026-07-16 03:17:54,254 | INFO | PASS | LIVE_AHFP_LCMS | https://lcms.aheadforprofits.com/login
-2026-07-16 03:17:54,261 | INFO | PASS | Racine | http://time.racineintl.com/sign-in
-2026-07-16 03:17:55,949 | INFO | PASS | Nissco_Main_Live | https://nissco.com/login
-2026-07-16 03:17:55,963 | INFO | PASS | Terminal 68  | https://terminal68.com/
-2026-07-16 03:17:56,167 | INFO | PASS | ConnectedServices | https://www.connectedservices.com/
-2026-07-16 03:17:56,176 | INFO | PASS | Service_Channel_SB | https://sb2login.servicechannel.com/
-2026-07-16 03:18:15,875 | INFO | PASS | LIVE_NISSCO_EVENT | https://events.nissco.com/home
-2026-07-16 03:18:15,877 | INFO | PASS | SB_NISSCO_EVENT | https://events.nissco.com/demo/home
-2026-07-16 03:18:27,838 | INFO | PASS | HD_ADMIN_LIVE | https://hostdry.com/hd-admin/sign-in
-2026-07-16 03:18:27,993 | INFO | PASS | AHFP_OLD_SITE | https://portal.aheadforprofits.com/AHFPWEB/#/login
-2026-07-16 05:39:27,018 | INFO | PASS | HomeStarPro | https://www.homestarpro.com/
-2026-07-16 05:39:41,338 | INFO | PASS | Connected Commerce | https://connectedcommerce.net/
-2026-07-16 05:39:44,683 | INFO | PASS | Racine | http://time.racineintl.com/sign-in
-2026-07-16 05:39:48,568 | INFO | PASS | Cart_Nissco | https://cart.nissco.com/
-2026-07-16 05:39:50,028 | INFO | PASS | CRE_LIVE  | https://ivr.connectedservices.com/sign-in
-2026-07-16 05:39:56,186 | INFO | PASS | Connected Ventures | https://connectedventures.net/
-2026-07-16 05:39:57,665 | INFO | PASS | LIVE_AHFP_LCMS | https://lcms.aheadforprofits.com/login
-2026-07-16 05:39:58,148 | INFO | PASS | SB_AHFP_LCMS | http://sb2.aheadforprofits.com/angular19/login
-2026-07-16 05:39:58,709 | INFO | PASS | CRE_SB  | http://sb2.connectedservices.com/sign-in
-2026-07-16 05:39:59,670 | INFO | PASS | HD_ADMIN_SB | http://sb.hostdry.com/hd-admin/sign-in
-2026-07-16 05:39:59,767 | INFO | PASS | AHFP_OLD_SITE | https://portal.aheadforprofits.com/AHFPWEB/#/login
-2026-07-16 05:39:59,796 | INFO | PASS | HD_ADMIN_LIVE | https://hostdry.com/hd-admin/sign-in
-2026-07-16 05:40:00,745 | INFO | PASS | Vonschrader | https://www.vonschrader.com/
-2026-07-16 05:40:04,598 | INFO | PASS | Nissco_Main_Live | https://nissco.com/login
-2026-07-16 05:40:06,166 | INFO | PASS | Terminal 68  | https://terminal68.com/
-2026-07-16 05:40:07,774 | INFO | PASS | Nissco_Main_SB | http://sandbox.nissco.com/angular13/login
-2026-07-16 05:40:08,299 | INFO | PASS | ConnectedServices | https://www.connectedservices.com/
-2026-07-16 05:40:08,547 | INFO | PASS | HostDry_LIVE | https://hostdry.com/
-2026-07-16 05:40:08,995 | INFO | PASS | Connected_Money | https://www.connectedmoney.com/solutions
-2026-07-16 05:40:09,060 | INFO | PASS | SB_HostDry | http://sandbox.hostdry.com/
-2026-07-16 05:40:11,122 | INFO | PASS | HostDry_SB | http://sb.hostdry.com/
-2026-07-16 05:40:12,600 | INFO | PASS | LIVE_NISSCO_EVENT | https://events.nissco.com/home
-2026-07-16 05:40:12,850 | INFO | PASS | SB_NISSCO_EVENT | https://events.nissco.com/demo/home
-2026-07-16 05:40:15,014 | INFO | PASS | Service_Channel_LIVE | https://login.servicechannel.com/
-2026-07-16 05:40:17,433 | INFO | PASS | Service_Channel_SB | https://sb2login.servicechannel.com/
-2026-07-16 05:41:27,991 | INFO | PASS | HomeStarPro | https://www.homestarpro.com/
-2026-07-16 05:41:31,587 | INFO | PASS | CRE_SB  | http://sb2.connectedservices.com/sign-in
-2026-07-16 05:41:34,430 | INFO | PASS | Connected_Money | https://www.connectedmoney.com/solutions
-2026-07-16 05:41:36,287 | INFO | PASS | Vonschrader | https://www.vonschrader.com/
-2026-07-16 05:41:37,929 | INFO | PASS | CRE_LIVE  | https://ivr.connectedservices.com/sign-in
-2026-07-16 05:41:39,422 | INFO | PASS | Service_Channel_SB | https://sb2login.servicechannel.com/
-2026-07-16 05:41:40,300 | INFO | PASS | Nissco_Main_Live | https://nissco.com/login
-2026-07-16 05:41:49,032 | INFO | PASS | ConnectedServices | https://www.connectedservices.com/
-2026-07-16 05:41:49,207 | INFO | PASS | Racine | http://time.racineintl.com/sign-in
-2026-07-16 05:41:50,467 | INFO | PASS | Nissco_Main_SB | http://sandbox.nissco.com/angular13/login
-2026-07-16 05:41:57,437 | INFO | PASS | HD_ADMIN_SB | http://sb.hostdry.com/hd-admin/sign-in
-2026-07-16 05:41:57,776 | INFO | PASS | HD_ADMIN_LIVE | https://hostdry.com/hd-admin/sign-in
-2026-07-16 05:42:04,668 | INFO | PASS | LIVE_NISSCO_EVENT | https://events.nissco.com/home
-2026-07-16 05:42:06,603 | INFO | PASS | HostDry_SB | http://sb.hostdry.com/
-2026-07-16 05:42:08,872 | INFO | PASS | SB_NISSCO_EVENT | https://events.nissco.com/demo/home
-2026-07-16 05:42:11,505 | INFO | PASS | AHFP_OLD_SITE | https://portal.aheadforprofits.com/AHFPWEB/#/login
-2026-07-16 05:42:12,080 | INFO | PASS | Cart_Nissco | https://cart.nissco.com/
-2026-07-16 05:42:12,933 | INFO | PASS | SB_AHFP_LCMS | http://sb2.aheadforprofits.com/angular19/login
-2026-07-16 05:42:14,042 | INFO | PASS | HostDry_LIVE | https://hostdry.com/
-2026-07-16 05:42:16,177 | INFO | PASS | LIVE_AHFP_LCMS | https://lcms.aheadforprofits.com/login
-2026-07-16 05:42:20,451 | INFO | PASS | Connected Ventures | https://connectedventures.net/
-2026-07-16 05:42:24,593 | INFO | PASS | SB_HostDry | http://sandbox.hostdry.com/
-2026-07-16 05:42:25,024 | INFO | PASS | Connected Commerce | https://connectedcommerce.net/
-2026-07-16 05:42:28,566 | INFO | PASS | Service_Channel_LIVE | https://login.servicechannel.com/
-2026-07-16 05:42:35,170 | INFO | PASS | Terminal 68  | https://terminal68.com/
+2026-07-16 06:42:12,546 | ERROR | FAIL | LIVE_NISSCO_EVENT | https://events.nissco.com/home | Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://events.nissco.com/home", waiting until "domcontentloaded"
+
+2026-07-16 06:42:12,654 | WARNING | RETRY | SB_NISSCO_EVENT | attempt 2/2 | Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://events.nissco.com/demo/home", waiting until "domcontentloaded"
+
+2026-07-16 06:42:12,702 | WARNING | RETRY | LIVE_NISSCO_EVENT | attempt 2/2 | Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://events.nissco.com/home", waiting until "domcontentloaded"
+
+2026-07-16 06:42:37,927 | INFO | PASS | LIVE_NISSCO_EVENT | https://events.nissco.com/home
+2026-07-16 06:42:41,635 | INFO | PASS | SB_NISSCO_EVENT | https://events.nissco.com/demo/home
+2026-07-16 06:46:37,673 | INFO | ------------------------------------------------------------------------------------------------------------------------
+2026-07-16 06:46:58,769 | INFO | PASS | HomeStarPro | https://www.homestarpro.com/
+2026-07-16 06:47:04,149 | INFO | PASS | HD_ADMIN_SB | http://sb.hostdry.com/hd-admin/sign-in
+2026-07-16 06:47:05,154 | INFO | PASS | Service_Channel_LIVE | https://login.servicechannel.com/
+2026-07-16 06:47:16,243 | INFO | PASS | Nissco_Main_SB | http://sandbox.nissco.com/angular13/login
+2026-07-16 06:47:35,625 | INFO | PASS | CRE_SB  | http://sb2.connectedservices.com/sign-in
+2026-07-16 06:47:35,858 | INFO | PASS | Cart_Nissco | https://cart.nissco.com/
+2026-07-16 06:47:36,287 | INFO | PASS | Vonschrader | https://www.vonschrader.com/
+2026-07-16 06:47:37,229 | INFO | PASS | HD_ADMIN_LIVE | https://hostdry.com/hd-admin/sign-in
+2026-07-16 06:47:37,300 | INFO | PASS | SB_AHFP_LCMS | http://sb2.aheadforprofits.com/angular19/login
+2026-07-16 06:47:42,482 | INFO | PASS | Connected Commerce | https://connectedcommerce.net/
+2026-07-16 06:47:42,583 | INFO | PASS | Connected_Money | https://www.connectedmoney.com/solutions
+2026-07-16 06:47:43,930 | INFO | PASS | Connected Ventures | https://connectedventures.net/
+2026-07-16 06:47:43,972 | INFO | PASS | SB_HostDry | http://sandbox.hostdry.com/
+2026-07-16 06:47:43,980 | INFO | PASS | LIVE_AHFP_LCMS | https://lcms.aheadforprofits.com/login
+2026-07-16 06:47:44,038 | INFO | PASS | Service_Channel_SB | https://sb2login.servicechannel.com/
+2026-07-16 06:48:02,996 | ERROR | FAIL | Racine | http://time.racineintl.com/sign-in | Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "http://time.racineintl.com/sign-in", waiting until "domcontentloaded"
+
+2026-07-16 06:48:03,088 | INFO | PASS | ConnectedServices | https://www.connectedservices.com/
+2026-07-16 06:48:03,093 | INFO | PASS | Nissco_Main_Live | https://nissco.com/login
+2026-07-16 06:48:03,460 | INFO | PASS | HostDry_SB | http://sb.hostdry.com/
+2026-07-16 06:48:04,619 | INFO | PASS | Terminal 68  | https://terminal68.com/
+2026-07-16 06:48:04,961 | INFO | PASS | HostDry_LIVE | https://hostdry.com/
+2026-07-16 06:48:05,992 | WARNING | RETRY | Racine | attempt 2/2 | Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "http://time.racineintl.com/sign-in", waiting until "domcontentloaded"
+
+2026-07-16 06:48:11,128 | INFO | PASS | CRE_LIVE  | https://ivr.connectedservices.com/sign-in
+2026-07-16 06:48:14,437 | ERROR | FAIL | SB_NISSCO_EVENT | https://events.nissco.com/demo/home | Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://events.nissco.com/demo/home", waiting until "domcontentloaded"
+
+2026-07-16 06:48:14,633 | INFO | PASS | AHFP_OLD_SITE | https://portal.aheadforprofits.com/AHFPWEB/#/login
+2026-07-16 06:48:14,643 | ERROR | FAIL | LIVE_NISSCO_EVENT | https://events.nissco.com/home | Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://events.nissco.com/home", waiting until "domcontentloaded"
+
+2026-07-16 06:48:14,651 | WARNING | RETRY | SB_NISSCO_EVENT | attempt 2/2 | Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://events.nissco.com/demo/home", waiting until "domcontentloaded"
+
+2026-07-16 06:48:14,721 | WARNING | RETRY | LIVE_NISSCO_EVENT | attempt 2/2 | Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://events.nissco.com/home", waiting until "domcontentloaded"
+
+2026-07-16 06:48:51,356 | INFO | PASS | Racine | http://time.racineintl.com/sign-in
+2026-07-16 06:48:53,637 | INFO | PASS | LIVE_NISSCO_EVENT | https://events.nissco.com/home
+2026-07-16 06:48:59,549 | INFO | PASS | SB_NISSCO_EVENT | https://events.nissco.com/demo/home

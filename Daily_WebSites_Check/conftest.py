@@ -69,9 +69,9 @@ def pytest_addoption(parser: pytest.Parser) -> None:
 	parser.addoption(
 		"--max-concurrency",
 		action="store",
-		default=6,
+		default=0,
 		type=int,
-		help="Maximum number of websites to check concurrently.",
+		help="Maximum number of websites to check concurrently (0 = run all sites at once).",
 	)
 	parser.addoption(
 		"--retry-count",
@@ -147,7 +147,9 @@ def settings(pytestconfig: pytest.Config) -> dict[str, Any]:
 @pytest.fixture(scope="session")
 def logger(settings: dict[str, Any]):
 	log_path = settings["report_path"].parent / "website_monitor.log"
-	return get_logger("website_monitor", log_path)
+	run_logger = get_logger("website_monitor", log_path)
+	run_logger.info("-" * 120)
+	return run_logger
 
 
 @pytest.fixture(scope="session")

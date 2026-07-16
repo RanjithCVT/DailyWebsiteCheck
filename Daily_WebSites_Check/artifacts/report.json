@@ -5000,6 +5000,2248 @@
           "error": ""
         }
       ]
+    },
+    {
+      "executed_at": "2026-07-16T05:58:49",
+      "total": 25,
+      "passed": 25,
+      "failed": 0,
+      "results": [
+        {
+          "site": "CRE_SB ",
+          "url": "http://sb2.connectedservices.com/sign-in",
+          "status": "PASS",
+          "duration_seconds": 8.7,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:#sidebar",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\CRE_SB_pass_20260716_055749.png",
+          "error": ""
+        },
+        {
+          "site": "Service_Channel_SB",
+          "url": "https://sb2login.servicechannel.com/",
+          "status": "PASS",
+          "duration_seconds": 15.6,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.css-45a2ri",
+            "login_url_contains:/ProviderAlp/Index"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Service_Channel_SB_pass_20260716_055756.png",
+          "error": ""
+        },
+        {
+          "site": "Connected_Money",
+          "url": "https://www.connectedmoney.com/solutions",
+          "status": "PASS",
+          "duration_seconds": 10.07,
+          "checks": [
+            "selector:.variety_payment"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Connected_Money_pass_20260716_055750.png",
+          "error": ""
+        },
+        {
+          "site": "Vonschrader",
+          "url": "https://www.vonschrader.com/",
+          "status": "PASS",
+          "duration_seconds": 13.56,
+          "checks": [
+            "selector:.vc_single_image-img"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Vonschrader_pass_20260716_055754.png",
+          "error": ""
+        },
+        {
+          "site": "HomeStarPro",
+          "url": "https://www.homestarpro.com/",
+          "status": "PASS",
+          "duration_seconds": 4.39,
+          "checks": [
+            "page_loaded"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HomeStarPro_pass_20260716_055745.png",
+          "error": ""
+        },
+        {
+          "site": "Nissco_Main_Live",
+          "url": "https://nissco.com/login",
+          "status": "PASS",
+          "duration_seconds": 13.87,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.content_sec",
+            "login_url_contains:/admin/globals"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Nissco_Main_Live_pass_20260716_055758.png",
+          "error": ""
+        },
+        {
+          "site": "CRE_LIVE ",
+          "url": "https://ivr.connectedservices.com/sign-in",
+          "status": "PASS",
+          "duration_seconds": 6.81,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:#sidebar",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\CRE_LIVE_pass_20260716_055756.png",
+          "error": ""
+        },
+        {
+          "site": "ConnectedServices",
+          "url": "https://www.connectedservices.com/",
+          "status": "PASS",
+          "duration_seconds": 14.89,
+          "checks": [
+            "selector:.logo-area"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\ConnectedServices_pass_20260716_055802.png",
+          "error": ""
+        },
+        {
+          "site": "SB_NISSCO_EVENT",
+          "url": "https://events.nissco.com/demo/home",
+          "status": "PASS",
+          "duration_seconds": 27.43,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.nav-item.dropdown",
+            "login_url_contains:/admin-event-listing"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\SB_NISSCO_EVENT_pass_20260716_055822.png",
+          "error": ""
+        },
+        {
+          "site": "LIVE_NISSCO_EVENT",
+          "url": "https://events.nissco.com/home",
+          "status": "PASS",
+          "duration_seconds": 24.58,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.nav-item.dropdown",
+            "login_url_contains:/admin-event-listing"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\LIVE_NISSCO_EVENT_pass_20260716_055821.png",
+          "error": ""
+        },
+        {
+          "site": "Racine",
+          "url": "http://time.racineintl.com/sign-in",
+          "status": "PASS",
+          "duration_seconds": 9.55,
+          "checks": [
+            "selector:#mat-input-0"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Racine_pass_20260716_055806.png",
+          "error": ""
+        },
+        {
+          "site": "Nissco_Main_SB",
+          "url": "http://sandbox.nissco.com/angular13/login",
+          "status": "PASS",
+          "duration_seconds": 11.77,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.content_sec",
+            "login_url_contains:/admin/globals"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Nissco_Main_SB_pass_20260716_055810.png",
+          "error": ""
+        },
+        {
+          "site": "HD_ADMIN_SB",
+          "url": "http://sb.hostdry.com/hd-admin/sign-in",
+          "status": "PASS",
+          "duration_seconds": 6.35,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.right_content",
+            "login_url_contains:/admin/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HD_ADMIN_SB_pass_20260716_055812.png",
+          "error": ""
+        },
+        {
+          "site": "HD_ADMIN_LIVE",
+          "url": "https://hostdry.com/hd-admin/sign-in",
+          "status": "PASS",
+          "duration_seconds": 8.74,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.right_content",
+            "login_url_contains:/admin/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HD_ADMIN_LIVE_pass_20260716_055815.png",
+          "error": ""
+        },
+        {
+          "site": "HostDry_SB",
+          "url": "http://sb.hostdry.com/",
+          "status": "PASS",
+          "duration_seconds": 18.87,
+          "checks": [
+            "selector:#rev_slider_3_1_forcefullwidth"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HostDry_SB_pass_20260716_055827.png",
+          "error": ""
+        },
+        {
+          "site": "HostDry_LIVE",
+          "url": "https://hostdry.com/",
+          "status": "PASS",
+          "duration_seconds": 13.45,
+          "checks": [
+            "selector:#rev_slider_3_1_forcefullwidth"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HostDry_LIVE_pass_20260716_055824.png",
+          "error": ""
+        },
+        {
+          "site": "Cart_Nissco",
+          "url": "https://cart.nissco.com/",
+          "status": "PASS",
+          "duration_seconds": 16.66,
+          "checks": [
+            "selector:.container_content"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Cart_Nissco_pass_20260716_055831.png",
+          "error": ""
+        },
+        {
+          "site": "AHFP_OLD_SITE",
+          "url": "https://portal.aheadforprofits.com/AHFPWEB/#/login",
+          "status": "PASS",
+          "duration_seconds": 9.59,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.img-avatar",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\AHFP_OLD_SITE_pass_20260716_055831.png",
+          "error": ""
+        },
+        {
+          "site": "SB_AHFP_LCMS",
+          "url": "http://sb2.aheadforprofits.com/angular19/login",
+          "status": "PASS",
+          "duration_seconds": 10.59,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.generalDashboardCardBox",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\SB_AHFP_LCMS_pass_20260716_055832.png",
+          "error": ""
+        },
+        {
+          "site": "LIVE_AHFP_LCMS",
+          "url": "https://lcms.aheadforprofits.com/login",
+          "status": "PASS",
+          "duration_seconds": 6.64,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.generalDashboardCardBox",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\LIVE_AHFP_LCMS_pass_20260716_055833.png",
+          "error": ""
+        },
+        {
+          "site": "Connected Commerce",
+          "url": "https://connectedcommerce.net/",
+          "status": "PASS",
+          "duration_seconds": 15.63,
+          "checks": [
+            "selector:.top-header"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Connected_Commerce_pass_20260716_055845.png",
+          "error": ""
+        },
+        {
+          "site": "Connected Ventures",
+          "url": "https://connectedventures.net/",
+          "status": "PASS",
+          "duration_seconds": 9.34,
+          "checks": [
+            "selector:.logo-area"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Connected_Ventures_pass_20260716_055839.png",
+          "error": ""
+        },
+        {
+          "site": "Terminal 68 ",
+          "url": "https://terminal68.com/",
+          "status": "PASS",
+          "duration_seconds": 13.17,
+          "checks": [
+            "selector:.web_container"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Terminal_68_pass_20260716_055840.png",
+          "error": ""
+        },
+        {
+          "site": "SB_HostDry",
+          "url": "http://sandbox.hostdry.com/",
+          "status": "PASS",
+          "duration_seconds": 14.54,
+          "checks": [
+            "selector:.navbar-brand"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\SB_HostDry_pass_20260716_055845.png",
+          "error": ""
+        },
+        {
+          "site": "Service_Channel_LIVE",
+          "url": "https://login.servicechannel.com/",
+          "status": "PASS",
+          "duration_seconds": 15.89,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.css-45a2ri",
+            "login_url_contains:/ProviderAlp/Index"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Service_Channel_LIVE_pass_20260716_055848.png",
+          "error": ""
+        }
+      ]
+    },
+    {
+      "executed_at": "2026-07-16T06:21:37",
+      "total": 25,
+      "passed": 22,
+      "failed": 3,
+      "results": [
+        {
+          "site": "CRE_SB ",
+          "url": "http://sb2.connectedservices.com/sign-in",
+          "status": "PASS",
+          "duration_seconds": 11.77,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:#sidebar",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\CRE_SB_pass_20260716_061702.png",
+          "error": ""
+        },
+        {
+          "site": "Service_Channel_SB",
+          "url": "https://sb2login.servicechannel.com/",
+          "status": "PASS",
+          "duration_seconds": 24.47,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.css-45a2ri",
+            "login_url_contains:/ProviderAlp/Index"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Service_Channel_SB_pass_20260716_061715.png",
+          "error": ""
+        },
+        {
+          "site": "Connected_Money",
+          "url": "https://www.connectedmoney.com/solutions",
+          "status": "PASS",
+          "duration_seconds": 11.79,
+          "checks": [
+            "selector:.variety_payment"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Connected_Money_pass_20260716_061702.png",
+          "error": ""
+        },
+        {
+          "site": "Vonschrader",
+          "url": "https://www.vonschrader.com/",
+          "status": "PASS",
+          "duration_seconds": 14.25,
+          "checks": [
+            "selector:.vc_single_image-img"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Vonschrader_pass_20260716_061705.png",
+          "error": ""
+        },
+        {
+          "site": "HomeStarPro",
+          "url": "https://www.homestarpro.com/",
+          "status": "PASS",
+          "duration_seconds": 4.33,
+          "checks": [
+            "page_loaded"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HomeStarPro_pass_20260716_061655.png",
+          "error": ""
+        },
+        {
+          "site": "Nissco_Main_Live",
+          "url": "https://nissco.com/login",
+          "status": "PASS",
+          "duration_seconds": 25.27,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.content_sec",
+            "login_url_contains:/admin/globals"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Nissco_Main_Live_pass_20260716_061714.png",
+          "error": ""
+        },
+        {
+          "site": "CRE_LIVE ",
+          "url": "https://ivr.connectedservices.com/sign-in",
+          "status": "PASS",
+          "duration_seconds": 10.1,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:#sidebar",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\CRE_LIVE_pass_20260716_061706.png",
+          "error": ""
+        },
+        {
+          "site": "ConnectedServices",
+          "url": "https://www.connectedservices.com/",
+          "status": "PASS",
+          "duration_seconds": 16.8,
+          "checks": [
+            "selector:.logo-area"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\ConnectedServices_pass_20260716_061717.png",
+          "error": ""
+        },
+        {
+          "site": "SB_NISSCO_EVENT",
+          "url": "https://events.nissco.com/demo/home",
+          "status": "PASS",
+          "duration_seconds": 41.87,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.nav-item.dropdown",
+            "login_url_contains:/admin-event-listing"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\SB_NISSCO_EVENT_pass_20260716_061743.png",
+          "error": ""
+        },
+        {
+          "site": "LIVE_NISSCO_EVENT",
+          "url": "https://events.nissco.com/home",
+          "status": "PASS",
+          "duration_seconds": 39.56,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.nav-item.dropdown",
+            "login_url_contains:/admin-event-listing"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\LIVE_NISSCO_EVENT_pass_20260716_061744.png",
+          "error": ""
+        },
+        {
+          "site": "Racine",
+          "url": "http://time.racineintl.com/sign-in",
+          "status": "PASS",
+          "duration_seconds": 8.56,
+          "checks": [
+            "selector:#mat-input-0"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Racine_pass_20260716_061716.png",
+          "error": ""
+        },
+        {
+          "site": "Nissco_Main_SB",
+          "url": "http://sandbox.nissco.com/angular13/login",
+          "status": "PASS",
+          "duration_seconds": 24.54,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.content_sec",
+            "login_url_contains:/admin/globals"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Nissco_Main_SB_pass_20260716_061737.png",
+          "error": ""
+        },
+        {
+          "site": "HD_ADMIN_SB",
+          "url": "http://sb.hostdry.com/hd-admin/sign-in",
+          "status": "PASS",
+          "duration_seconds": 18.34,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.right_content",
+            "login_url_contains:/admin/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HD_ADMIN_SB_pass_20260716_061733.png",
+          "error": ""
+        },
+        {
+          "site": "HD_ADMIN_LIVE",
+          "url": "https://hostdry.com/hd-admin/sign-in",
+          "status": "PASS",
+          "duration_seconds": 15.57,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.right_content",
+            "login_url_contains:/admin/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HD_ADMIN_LIVE_pass_20260716_061734.png",
+          "error": ""
+        },
+        {
+          "site": "HostDry_SB",
+          "url": "http://sb.hostdry.com/",
+          "status": "PASS",
+          "duration_seconds": 14.04,
+          "checks": [
+            "selector:#rev_slider_3_1_forcefullwidth"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HostDry_SB_pass_20260716_061734.png",
+          "error": ""
+        },
+        {
+          "site": "HostDry_LIVE",
+          "url": "https://hostdry.com/",
+          "status": "PASS",
+          "duration_seconds": 17.58,
+          "checks": [
+            "selector:#rev_slider_3_1_forcefullwidth"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HostDry_LIVE_pass_20260716_061751.png",
+          "error": ""
+        },
+        {
+          "site": "Cart_Nissco",
+          "url": "https://cart.nissco.com/",
+          "status": "PASS",
+          "duration_seconds": 15.16,
+          "checks": [
+            "selector:.container_content"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Cart_Nissco_pass_20260716_061750.png",
+          "error": ""
+        },
+        {
+          "site": "AHFP_OLD_SITE",
+          "url": "https://portal.aheadforprofits.com/AHFPWEB/#/login",
+          "status": "FAIL",
+          "duration_seconds": 40.75,
+          "checks": [],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\AHFP_OLD_SITE_fail_20260716_062022.png",
+          "error": "Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://portal.aheadforprofits.com/AHFPWEB/#/login\nCall log:\n  - navigating to \"https://portal.aheadforprofits.com/AHFPWEB/#/login\", waiting until \"domcontentloaded\"\n"
+        },
+        {
+          "site": "SB_AHFP_LCMS",
+          "url": "http://sb2.aheadforprofits.com/angular19/login",
+          "status": "PASS",
+          "duration_seconds": 10.2,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.generalDashboardCardBox",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\SB_AHFP_LCMS_pass_20260716_061749.png",
+          "error": ""
+        },
+        {
+          "site": "LIVE_AHFP_LCMS",
+          "url": "https://lcms.aheadforprofits.com/login",
+          "status": "PASS",
+          "duration_seconds": 10.08,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.generalDashboardCardBox",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\LIVE_AHFP_LCMS_pass_20260716_061755.png",
+          "error": ""
+        },
+        {
+          "site": "Connected Commerce",
+          "url": "https://connectedcommerce.net/",
+          "status": "PASS",
+          "duration_seconds": 72.19,
+          "checks": [
+            "selector:.top-header"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Connected_Commerce_pass_20260716_061858.png",
+          "error": ""
+        },
+        {
+          "site": "Connected Ventures",
+          "url": "https://connectedventures.net/",
+          "status": "PASS",
+          "duration_seconds": 65.81,
+          "checks": [
+            "selector:.logo-area"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Connected_Ventures_pass_20260716_061857.png",
+          "error": ""
+        },
+        {
+          "site": "Terminal 68 ",
+          "url": "https://terminal68.com/",
+          "status": "PASS",
+          "duration_seconds": 64.8,
+          "checks": [
+            "selector:.web_container"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Terminal_68_pass_20260716_061855.png",
+          "error": ""
+        },
+        {
+          "site": "SB_HostDry",
+          "url": "http://sandbox.hostdry.com/",
+          "status": "FAIL",
+          "duration_seconds": 36.05,
+          "checks": [],
+          "screenshot": "",
+          "error": "Page.goto: Target page, context or browser has been closed\nCall log:\n  - navigating to \"http://sandbox.hostdry.com/\", waiting until \"domcontentloaded\"\n"
+        },
+        {
+          "site": "Service_Channel_LIVE",
+          "url": "https://login.servicechannel.com/",
+          "status": "FAIL",
+          "duration_seconds": 0.25,
+          "checks": [],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Service_Channel_LIVE_fail_20260716_061822.png",
+          "error": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://login.servicechannel.com/\nCall log:\n  - navigating to \"https://login.servicechannel.com/\", waiting until \"domcontentloaded\"\n"
+        }
+      ]
+    },
+    {
+      "executed_at": "2026-07-16T06:34:32",
+      "total": 25,
+      "passed": 25,
+      "failed": 0,
+      "results": [
+        {
+          "site": "CRE_SB ",
+          "url": "http://sb2.connectedservices.com/sign-in",
+          "status": "PASS",
+          "duration_seconds": 7.93,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:#sidebar",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\CRE_SB_pass_20260716_063331.png",
+          "error": ""
+        },
+        {
+          "site": "Service_Channel_SB",
+          "url": "https://sb2login.servicechannel.com/",
+          "status": "PASS",
+          "duration_seconds": 17.12,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.css-45a2ri",
+            "login_url_contains:/ProviderAlp/Index"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Service_Channel_SB_pass_20260716_063340.png",
+          "error": ""
+        },
+        {
+          "site": "Connected_Money",
+          "url": "https://www.connectedmoney.com/solutions",
+          "status": "PASS",
+          "duration_seconds": 12.51,
+          "checks": [
+            "selector:.variety_payment"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Connected_Money_pass_20260716_063335.png",
+          "error": ""
+        },
+        {
+          "site": "Vonschrader",
+          "url": "https://www.vonschrader.com/",
+          "status": "PASS",
+          "duration_seconds": 12.51,
+          "checks": [
+            "selector:.vc_single_image-img"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Vonschrader_pass_20260716_063335.png",
+          "error": ""
+        },
+        {
+          "site": "HomeStarPro",
+          "url": "https://www.homestarpro.com/",
+          "status": "PASS",
+          "duration_seconds": 2.9,
+          "checks": [
+            "page_loaded"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HomeStarPro_pass_20260716_063326.png",
+          "error": ""
+        },
+        {
+          "site": "Nissco_Main_Live",
+          "url": "https://nissco.com/login",
+          "status": "PASS",
+          "duration_seconds": 14.36,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.content_sec",
+            "login_url_contains:/admin/globals"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Nissco_Main_Live_pass_20260716_063337.png",
+          "error": ""
+        },
+        {
+          "site": "CRE_LIVE ",
+          "url": "https://ivr.connectedservices.com/sign-in",
+          "status": "PASS",
+          "duration_seconds": 7.4,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:#sidebar",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\CRE_LIVE_pass_20260716_063334.png",
+          "error": ""
+        },
+        {
+          "site": "ConnectedServices",
+          "url": "https://www.connectedservices.com/",
+          "status": "PASS",
+          "duration_seconds": 13.44,
+          "checks": [
+            "selector:.logo-area"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\ConnectedServices_pass_20260716_063344.png",
+          "error": ""
+        },
+        {
+          "site": "SB_NISSCO_EVENT",
+          "url": "https://events.nissco.com/demo/home",
+          "status": "PASS",
+          "duration_seconds": 42.4,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.nav-item.dropdown",
+            "login_url_contains:/admin-event-listing"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\SB_NISSCO_EVENT_pass_20260716_063416.png",
+          "error": ""
+        },
+        {
+          "site": "LIVE_NISSCO_EVENT",
+          "url": "https://events.nissco.com/home",
+          "status": "PASS",
+          "duration_seconds": 40.22,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.nav-item.dropdown",
+            "login_url_contains:/admin-event-listing"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\LIVE_NISSCO_EVENT_pass_20260716_063415.png",
+          "error": ""
+        },
+        {
+          "site": "Racine",
+          "url": "http://time.racineintl.com/sign-in",
+          "status": "PASS",
+          "duration_seconds": 10.64,
+          "checks": [
+            "selector:#mat-input-0"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Racine_pass_20260716_063345.png",
+          "error": ""
+        },
+        {
+          "site": "Nissco_Main_SB",
+          "url": "http://sandbox.nissco.com/angular13/login",
+          "status": "PASS",
+          "duration_seconds": 13.79,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.content_sec",
+            "login_url_contains:/admin/globals"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Nissco_Main_SB_pass_20260716_063352.png",
+          "error": ""
+        },
+        {
+          "site": "HD_ADMIN_SB",
+          "url": "http://sb.hostdry.com/hd-admin/sign-in",
+          "status": "PASS",
+          "duration_seconds": 7.2,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.right_content",
+            "login_url_contains:/admin/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HD_ADMIN_SB_pass_20260716_063348.png",
+          "error": ""
+        },
+        {
+          "site": "HD_ADMIN_LIVE",
+          "url": "https://hostdry.com/hd-admin/sign-in",
+          "status": "PASS",
+          "duration_seconds": 12.71,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.right_content",
+            "login_url_contains:/admin/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HD_ADMIN_LIVE_pass_20260716_063358.png",
+          "error": ""
+        },
+        {
+          "site": "HostDry_SB",
+          "url": "http://sb.hostdry.com/",
+          "status": "PASS",
+          "duration_seconds": 13.3,
+          "checks": [
+            "selector:#rev_slider_3_1_forcefullwidth"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HostDry_SB_pass_20260716_063359.png",
+          "error": ""
+        },
+        {
+          "site": "HostDry_LIVE",
+          "url": "https://hostdry.com/",
+          "status": "PASS",
+          "duration_seconds": 15.82,
+          "checks": [
+            "selector:#rev_slider_3_1_forcefullwidth"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HostDry_LIVE_pass_20260716_063402.png",
+          "error": ""
+        },
+        {
+          "site": "Cart_Nissco",
+          "url": "https://cart.nissco.com/",
+          "status": "PASS",
+          "duration_seconds": 15.6,
+          "checks": [
+            "selector:.container_content"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Cart_Nissco_pass_20260716_063407.png",
+          "error": ""
+        },
+        {
+          "site": "AHFP_OLD_SITE",
+          "url": "https://portal.aheadforprofits.com/AHFPWEB/#/login",
+          "status": "PASS",
+          "duration_seconds": 7.96,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.img-avatar",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\AHFP_OLD_SITE_pass_20260716_063405.png",
+          "error": ""
+        },
+        {
+          "site": "SB_AHFP_LCMS",
+          "url": "http://sb2.aheadforprofits.com/angular19/login",
+          "status": "PASS",
+          "duration_seconds": 9.1,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.generalDashboardCardBox",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\SB_AHFP_LCMS_pass_20260716_063409.png",
+          "error": ""
+        },
+        {
+          "site": "LIVE_AHFP_LCMS",
+          "url": "https://lcms.aheadforprofits.com/login",
+          "status": "PASS",
+          "duration_seconds": 8.21,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.generalDashboardCardBox",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\LIVE_AHFP_LCMS_pass_20260716_063412.png",
+          "error": ""
+        },
+        {
+          "site": "Connected Commerce",
+          "url": "https://connectedcommerce.net/",
+          "status": "PASS",
+          "duration_seconds": 18.27,
+          "checks": [
+            "selector:.top-header"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Connected_Commerce_pass_20260716_063421.png",
+          "error": ""
+        },
+        {
+          "site": "Connected Ventures",
+          "url": "https://connectedventures.net/",
+          "status": "PASS",
+          "duration_seconds": 8.7,
+          "checks": [
+            "selector:.logo-area"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Connected_Ventures_pass_20260716_063415.png",
+          "error": ""
+        },
+        {
+          "site": "Terminal 68 ",
+          "url": "https://terminal68.com/",
+          "status": "PASS",
+          "duration_seconds": 14.49,
+          "checks": [
+            "selector:.web_container"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Terminal_68_pass_20260716_063419.png",
+          "error": ""
+        },
+        {
+          "site": "SB_HostDry",
+          "url": "http://sandbox.hostdry.com/",
+          "status": "PASS",
+          "duration_seconds": 12.31,
+          "checks": [
+            "selector:.navbar-brand"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\SB_HostDry_pass_20260716_063421.png",
+          "error": ""
+        },
+        {
+          "site": "Service_Channel_LIVE",
+          "url": "https://login.servicechannel.com/",
+          "status": "PASS",
+          "duration_seconds": 13.54,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.css-45a2ri",
+            "login_url_contains:/ProviderAlp/Index"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Service_Channel_LIVE_pass_20260716_063431.png",
+          "error": ""
+        }
+      ]
+    },
+    {
+      "executed_at": "2026-07-16T06:38:02",
+      "total": 25,
+      "passed": 25,
+      "failed": 0,
+      "results": [
+        {
+          "site": "CRE_SB ",
+          "url": "http://sb2.connectedservices.com/sign-in",
+          "status": "PASS",
+          "duration_seconds": 7.81,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:#sidebar",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\CRE_SB_pass_20260716_063644.png",
+          "error": ""
+        },
+        {
+          "site": "Service_Channel_SB",
+          "url": "https://sb2login.servicechannel.com/",
+          "status": "PASS",
+          "duration_seconds": 16.97,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.css-45a2ri",
+            "login_url_contains:/ProviderAlp/Index"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Service_Channel_SB_pass_20260716_063652.png",
+          "error": ""
+        },
+        {
+          "site": "Connected_Money",
+          "url": "https://www.connectedmoney.com/solutions",
+          "status": "PASS",
+          "duration_seconds": 11.01,
+          "checks": [
+            "selector:.variety_payment"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Connected_Money_pass_20260716_063647.png",
+          "error": ""
+        },
+        {
+          "site": "Vonschrader",
+          "url": "https://www.vonschrader.com/",
+          "status": "PASS",
+          "duration_seconds": 13.43,
+          "checks": [
+            "selector:.vc_single_image-img"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Vonschrader_pass_20260716_063648.png",
+          "error": ""
+        },
+        {
+          "site": "HomeStarPro",
+          "url": "https://www.homestarpro.com/",
+          "status": "PASS",
+          "duration_seconds": 2.85,
+          "checks": [
+            "page_loaded"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HomeStarPro_pass_20260716_063639.png",
+          "error": ""
+        },
+        {
+          "site": "Nissco_Main_Live",
+          "url": "https://nissco.com/login",
+          "status": "PASS",
+          "duration_seconds": 13.96,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.content_sec",
+            "login_url_contains:/admin/globals"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Nissco_Main_Live_pass_20260716_063650.png",
+          "error": ""
+        },
+        {
+          "site": "CRE_LIVE ",
+          "url": "https://ivr.connectedservices.com/sign-in",
+          "status": "PASS",
+          "duration_seconds": 8.19,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:#sidebar",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\CRE_LIVE_pass_20260716_063646.png",
+          "error": ""
+        },
+        {
+          "site": "ConnectedServices",
+          "url": "https://www.connectedservices.com/",
+          "status": "PASS",
+          "duration_seconds": 15.86,
+          "checks": [
+            "selector:.logo-area"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\ConnectedServices_pass_20260716_063657.png",
+          "error": ""
+        },
+        {
+          "site": "SB_NISSCO_EVENT",
+          "url": "https://events.nissco.com/demo/home",
+          "status": "PASS",
+          "duration_seconds": 47.22,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.nav-item.dropdown",
+            "login_url_contains:/admin-event-listing"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\SB_NISSCO_EVENT_pass_20260716_063734.png",
+          "error": ""
+        },
+        {
+          "site": "LIVE_NISSCO_EVENT",
+          "url": "https://events.nissco.com/home",
+          "status": "PASS",
+          "duration_seconds": 55.03,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.nav-item.dropdown",
+            "login_url_contains:/admin-event-listing"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\LIVE_NISSCO_EVENT_pass_20260716_063737.png",
+          "error": ""
+        },
+        {
+          "site": "Racine",
+          "url": "http://time.racineintl.com/sign-in",
+          "status": "PASS",
+          "duration_seconds": 11.89,
+          "checks": [
+            "selector:#mat-input-0"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Racine_pass_20260716_063701.png",
+          "error": ""
+        },
+        {
+          "site": "Nissco_Main_SB",
+          "url": "http://sandbox.nissco.com/angular13/login",
+          "status": "PASS",
+          "duration_seconds": 23.29,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.content_sec",
+            "login_url_contains:/admin/globals"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Nissco_Main_SB_pass_20260716_063710.png",
+          "error": ""
+        },
+        {
+          "site": "HD_ADMIN_SB",
+          "url": "http://sb.hostdry.com/hd-admin/sign-in",
+          "status": "PASS",
+          "duration_seconds": 7.26,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.right_content",
+            "login_url_contains:/admin/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HD_ADMIN_SB_pass_20260716_063701.png",
+          "error": ""
+        },
+        {
+          "site": "HD_ADMIN_LIVE",
+          "url": "https://hostdry.com/hd-admin/sign-in",
+          "status": "PASS",
+          "duration_seconds": 21.33,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.right_content",
+            "login_url_contains:/admin/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HD_ADMIN_LIVE_pass_20260716_063720.png",
+          "error": ""
+        },
+        {
+          "site": "HostDry_SB",
+          "url": "http://sb.hostdry.com/",
+          "status": "PASS",
+          "duration_seconds": 20.6,
+          "checks": [
+            "selector:#rev_slider_3_1_forcefullwidth"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HostDry_SB_pass_20260716_063717.png",
+          "error": ""
+        },
+        {
+          "site": "HostDry_LIVE",
+          "url": "https://hostdry.com/",
+          "status": "PASS",
+          "duration_seconds": 19.84,
+          "checks": [
+            "selector:#rev_slider_3_1_forcefullwidth"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HostDry_LIVE_pass_20260716_063717.png",
+          "error": ""
+        },
+        {
+          "site": "Cart_Nissco",
+          "url": "https://cart.nissco.com/",
+          "status": "PASS",
+          "duration_seconds": 14.27,
+          "checks": [
+            "selector:.container_content"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Cart_Nissco_pass_20260716_063727.png",
+          "error": ""
+        },
+        {
+          "site": "AHFP_OLD_SITE",
+          "url": "https://portal.aheadforprofits.com/AHFPWEB/#/login",
+          "status": "PASS",
+          "duration_seconds": 7.7,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.img-avatar",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\AHFP_OLD_SITE_pass_20260716_063730.png",
+          "error": ""
+        },
+        {
+          "site": "SB_AHFP_LCMS",
+          "url": "http://sb2.aheadforprofits.com/angular19/login",
+          "status": "PASS",
+          "duration_seconds": 8.34,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.generalDashboardCardBox",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\SB_AHFP_LCMS_pass_20260716_063730.png",
+          "error": ""
+        },
+        {
+          "site": "LIVE_AHFP_LCMS",
+          "url": "https://lcms.aheadforprofits.com/login",
+          "status": "PASS",
+          "duration_seconds": 6.19,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.generalDashboardCardBox",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\LIVE_AHFP_LCMS_pass_20260716_063729.png",
+          "error": ""
+        },
+        {
+          "site": "Connected Commerce",
+          "url": "https://connectedcommerce.net/",
+          "status": "PASS",
+          "duration_seconds": 19.44,
+          "checks": [
+            "selector:.top-header"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Connected_Commerce_pass_20260716_063745.png",
+          "error": ""
+        },
+        {
+          "site": "Connected Ventures",
+          "url": "https://connectedventures.net/",
+          "status": "PASS",
+          "duration_seconds": 20.75,
+          "checks": [
+            "selector:.logo-area"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Connected_Ventures_pass_20260716_063745.png",
+          "error": ""
+        },
+        {
+          "site": "Terminal 68 ",
+          "url": "https://terminal68.com/",
+          "status": "PASS",
+          "duration_seconds": 13.27,
+          "checks": [
+            "selector:.web_container"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Terminal_68_pass_20260716_063737.png",
+          "error": ""
+        },
+        {
+          "site": "SB_HostDry",
+          "url": "http://sandbox.hostdry.com/",
+          "status": "PASS",
+          "duration_seconds": 29.0,
+          "checks": [
+            "selector:.navbar-brand"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\SB_HostDry_pass_20260716_063757.png",
+          "error": ""
+        },
+        {
+          "site": "Service_Channel_LIVE",
+          "url": "https://login.servicechannel.com/",
+          "status": "PASS",
+          "duration_seconds": 20.48,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.css-45a2ri",
+            "login_url_contains:/ProviderAlp/Index"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Service_Channel_LIVE_pass_20260716_063753.png",
+          "error": ""
+        }
+      ]
+    },
+    {
+      "executed_at": "2026-07-16T06:39:34",
+      "total": 25,
+      "passed": 25,
+      "failed": 0,
+      "results": [
+        {
+          "site": "CRE_SB ",
+          "url": "http://sb2.connectedservices.com/sign-in",
+          "status": "PASS",
+          "duration_seconds": 13.09,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:#sidebar",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\CRE_SB_pass_20260716_063823.png",
+          "error": ""
+        },
+        {
+          "site": "Service_Channel_SB",
+          "url": "https://sb2login.servicechannel.com/",
+          "status": "PASS",
+          "duration_seconds": 19.26,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.css-45a2ri",
+            "login_url_contains:/ProviderAlp/Index"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Service_Channel_SB_pass_20260716_063833.png",
+          "error": ""
+        },
+        {
+          "site": "Connected_Money",
+          "url": "https://www.connectedmoney.com/solutions",
+          "status": "PASS",
+          "duration_seconds": 13.09,
+          "checks": [
+            "selector:.variety_payment"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Connected_Money_pass_20260716_063824.png",
+          "error": ""
+        },
+        {
+          "site": "Vonschrader",
+          "url": "https://www.vonschrader.com/",
+          "status": "PASS",
+          "duration_seconds": 13.14,
+          "checks": [
+            "selector:.vc_single_image-img"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Vonschrader_pass_20260716_063825.png",
+          "error": ""
+        },
+        {
+          "site": "HomeStarPro",
+          "url": "https://www.homestarpro.com/",
+          "status": "PASS",
+          "duration_seconds": 2.92,
+          "checks": [
+            "page_loaded"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HomeStarPro_pass_20260716_063817.png",
+          "error": ""
+        },
+        {
+          "site": "Nissco_Main_Live",
+          "url": "https://nissco.com/login",
+          "status": "PASS",
+          "duration_seconds": 18.6,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.content_sec",
+            "login_url_contains:/admin/globals"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Nissco_Main_Live_pass_20260716_063830.png",
+          "error": ""
+        },
+        {
+          "site": "CRE_LIVE ",
+          "url": "https://ivr.connectedservices.com/sign-in",
+          "status": "PASS",
+          "duration_seconds": 11.22,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:#sidebar",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\CRE_LIVE_pass_20260716_063830.png",
+          "error": ""
+        },
+        {
+          "site": "ConnectedServices",
+          "url": "https://www.connectedservices.com/",
+          "status": "PASS",
+          "duration_seconds": 16.52,
+          "checks": [
+            "selector:.logo-area"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\ConnectedServices_pass_20260716_063840.png",
+          "error": ""
+        },
+        {
+          "site": "SB_NISSCO_EVENT",
+          "url": "https://events.nissco.com/demo/home",
+          "status": "PASS",
+          "duration_seconds": 46.74,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.nav-item.dropdown",
+            "login_url_contains:/admin-event-listing"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\SB_NISSCO_EVENT_pass_20260716_063914.png",
+          "error": ""
+        },
+        {
+          "site": "LIVE_NISSCO_EVENT",
+          "url": "https://events.nissco.com/home",
+          "status": "PASS",
+          "duration_seconds": 46.73,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.nav-item.dropdown",
+            "login_url_contains:/admin-event-listing"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\LIVE_NISSCO_EVENT_pass_20260716_063915.png",
+          "error": ""
+        },
+        {
+          "site": "Racine",
+          "url": "http://time.racineintl.com/sign-in",
+          "status": "PASS",
+          "duration_seconds": 15.43,
+          "checks": [
+            "selector:#mat-input-0"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Racine_pass_20260716_063841.png",
+          "error": ""
+        },
+        {
+          "site": "Nissco_Main_SB",
+          "url": "http://sandbox.nissco.com/angular13/login",
+          "status": "PASS",
+          "duration_seconds": 17.84,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.content_sec",
+            "login_url_contains:/admin/globals"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Nissco_Main_SB_pass_20260716_063848.png",
+          "error": ""
+        },
+        {
+          "site": "HD_ADMIN_SB",
+          "url": "http://sb.hostdry.com/hd-admin/sign-in",
+          "status": "PASS",
+          "duration_seconds": 10.82,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.right_content",
+            "login_url_contains:/admin/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HD_ADMIN_SB_pass_20260716_063843.png",
+          "error": ""
+        },
+        {
+          "site": "HD_ADMIN_LIVE",
+          "url": "https://hostdry.com/hd-admin/sign-in",
+          "status": "PASS",
+          "duration_seconds": 13.95,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.right_content",
+            "login_url_contains:/admin/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HD_ADMIN_LIVE_pass_20260716_063859.png",
+          "error": ""
+        },
+        {
+          "site": "HostDry_SB",
+          "url": "http://sb.hostdry.com/",
+          "status": "PASS",
+          "duration_seconds": 17.79,
+          "checks": [
+            "selector:#rev_slider_3_1_forcefullwidth"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HostDry_SB_pass_20260716_063900.png",
+          "error": ""
+        },
+        {
+          "site": "HostDry_LIVE",
+          "url": "https://hostdry.com/",
+          "status": "PASS",
+          "duration_seconds": 16.41,
+          "checks": [
+            "selector:#rev_slider_3_1_forcefullwidth"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HostDry_LIVE_pass_20260716_063859.png",
+          "error": ""
+        },
+        {
+          "site": "Cart_Nissco",
+          "url": "https://cart.nissco.com/",
+          "status": "PASS",
+          "duration_seconds": 14.15,
+          "checks": [
+            "selector:.container_content"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Cart_Nissco_pass_20260716_063905.png",
+          "error": ""
+        },
+        {
+          "site": "AHFP_OLD_SITE",
+          "url": "https://portal.aheadforprofits.com/AHFPWEB/#/login",
+          "status": "PASS",
+          "duration_seconds": 8.87,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.img-avatar",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\AHFP_OLD_SITE_pass_20260716_063909.png",
+          "error": ""
+        },
+        {
+          "site": "SB_AHFP_LCMS",
+          "url": "http://sb2.aheadforprofits.com/angular19/login",
+          "status": "PASS",
+          "duration_seconds": 10.54,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.generalDashboardCardBox",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\SB_AHFP_LCMS_pass_20260716_063913.png",
+          "error": ""
+        },
+        {
+          "site": "LIVE_AHFP_LCMS",
+          "url": "https://lcms.aheadforprofits.com/login",
+          "status": "PASS",
+          "duration_seconds": 9.42,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.generalDashboardCardBox",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\LIVE_AHFP_LCMS_pass_20260716_063912.png",
+          "error": ""
+        },
+        {
+          "site": "Connected Commerce",
+          "url": "https://connectedcommerce.net/",
+          "status": "PASS",
+          "duration_seconds": 11.81,
+          "checks": [
+            "selector:.top-header"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Connected_Commerce_pass_20260716_063915.png",
+          "error": ""
+        },
+        {
+          "site": "Connected Ventures",
+          "url": "https://connectedventures.net/",
+          "status": "PASS",
+          "duration_seconds": 9.15,
+          "checks": [
+            "selector:.logo-area"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Connected_Ventures_pass_20260716_063917.png",
+          "error": ""
+        },
+        {
+          "site": "Terminal 68 ",
+          "url": "https://terminal68.com/",
+          "status": "PASS",
+          "duration_seconds": 19.07,
+          "checks": [
+            "selector:.web_container"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Terminal_68_pass_20260716_063930.png",
+          "error": ""
+        },
+        {
+          "site": "SB_HostDry",
+          "url": "http://sandbox.hostdry.com/",
+          "status": "PASS",
+          "duration_seconds": 10.62,
+          "checks": [
+            "selector:.navbar-brand"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\SB_HostDry_pass_20260716_063923.png",
+          "error": ""
+        },
+        {
+          "site": "Service_Channel_LIVE",
+          "url": "https://login.servicechannel.com/",
+          "status": "PASS",
+          "duration_seconds": 12.28,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.css-45a2ri",
+            "login_url_contains:/ProviderAlp/Index"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Service_Channel_LIVE_pass_20260716_063928.png",
+          "error": ""
+        }
+      ]
+    },
+    {
+      "executed_at": "2026-07-16T06:42:42",
+      "total": 25,
+      "passed": 25,
+      "failed": 0,
+      "results": [
+        {
+          "site": "CRE_SB ",
+          "url": "http://sb2.connectedservices.com/sign-in",
+          "status": "PASS",
+          "duration_seconds": 43.03,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:#sidebar",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\CRE_SB_pass_20260716_064120.png",
+          "error": ""
+        },
+        {
+          "site": "Service_Channel_SB",
+          "url": "https://sb2login.servicechannel.com/",
+          "status": "PASS",
+          "duration_seconds": 43.09,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.css-45a2ri",
+            "login_url_contains:/ProviderAlp/Index"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Service_Channel_SB_pass_20260716_064117.png",
+          "error": ""
+        },
+        {
+          "site": "Connected_Money",
+          "url": "https://www.connectedmoney.com/solutions",
+          "status": "PASS",
+          "duration_seconds": 42.9,
+          "checks": [
+            "selector:.variety_payment"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Connected_Money_pass_20260716_064111.png",
+          "error": ""
+        },
+        {
+          "site": "Vonschrader",
+          "url": "https://www.vonschrader.com/",
+          "status": "PASS",
+          "duration_seconds": 53.02,
+          "checks": [
+            "selector:.vc_single_image-img"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Vonschrader_pass_20260716_064123.png",
+          "error": ""
+        },
+        {
+          "site": "HomeStarPro",
+          "url": "https://www.homestarpro.com/",
+          "status": "PASS",
+          "duration_seconds": 4.9,
+          "checks": [
+            "page_loaded"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HomeStarPro_pass_20260716_064056.png",
+          "error": ""
+        },
+        {
+          "site": "Nissco_Main_Live",
+          "url": "https://nissco.com/login",
+          "status": "PASS",
+          "duration_seconds": 57.13,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.content_sec",
+            "login_url_contains:/admin/globals"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Nissco_Main_Live_pass_20260716_064123.png",
+          "error": ""
+        },
+        {
+          "site": "CRE_LIVE ",
+          "url": "https://ivr.connectedservices.com/sign-in",
+          "status": "PASS",
+          "duration_seconds": 57.71,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:#sidebar",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\CRE_LIVE_pass_20260716_064148.png",
+          "error": ""
+        },
+        {
+          "site": "ConnectedServices",
+          "url": "https://www.connectedservices.com/",
+          "status": "PASS",
+          "duration_seconds": 53.26,
+          "checks": [
+            "selector:.logo-area"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\ConnectedServices_pass_20260716_064123.png",
+          "error": ""
+        },
+        {
+          "site": "SB_NISSCO_EVENT",
+          "url": "https://events.nissco.com/demo/home",
+          "status": "PASS",
+          "duration_seconds": 26.97,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.nav-item.dropdown",
+            "login_url_contains:/admin-event-listing"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\SB_NISSCO_EVENT_pass_20260716_064241.png",
+          "error": ""
+        },
+        {
+          "site": "LIVE_NISSCO_EVENT",
+          "url": "https://events.nissco.com/home",
+          "status": "PASS",
+          "duration_seconds": 23.24,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.nav-item.dropdown",
+            "login_url_contains:/admin-event-listing"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\LIVE_NISSCO_EVENT_pass_20260716_064237.png",
+          "error": ""
+        },
+        {
+          "site": "Racine",
+          "url": "http://time.racineintl.com/sign-in",
+          "status": "PASS",
+          "duration_seconds": 57.15,
+          "checks": [
+            "selector:#mat-input-0"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Racine_pass_20260716_064148.png",
+          "error": ""
+        },
+        {
+          "site": "Nissco_Main_SB",
+          "url": "http://sandbox.nissco.com/angular13/login",
+          "status": "PASS",
+          "duration_seconds": 43.07,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.content_sec",
+            "login_url_contains:/admin/globals"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Nissco_Main_SB_pass_20260716_064116.png",
+          "error": ""
+        },
+        {
+          "site": "HD_ADMIN_SB",
+          "url": "http://sb.hostdry.com/hd-admin/sign-in",
+          "status": "PASS",
+          "duration_seconds": 25.39,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.right_content",
+            "login_url_contains:/admin/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HD_ADMIN_SB_pass_20260716_064110.png",
+          "error": ""
+        },
+        {
+          "site": "HD_ADMIN_LIVE",
+          "url": "https://hostdry.com/hd-admin/sign-in",
+          "status": "PASS",
+          "duration_seconds": 24.5,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.right_content",
+            "login_url_contains:/admin/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HD_ADMIN_LIVE_pass_20260716_064114.png",
+          "error": ""
+        },
+        {
+          "site": "HostDry_SB",
+          "url": "http://sb.hostdry.com/",
+          "status": "PASS",
+          "duration_seconds": 43.4,
+          "checks": [
+            "selector:#rev_slider_3_1_forcefullwidth"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HostDry_SB_pass_20260716_064115.png",
+          "error": ""
+        },
+        {
+          "site": "HostDry_LIVE",
+          "url": "https://hostdry.com/",
+          "status": "PASS",
+          "duration_seconds": 44.08,
+          "checks": [
+            "selector:#rev_slider_3_1_forcefullwidth"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HostDry_LIVE_pass_20260716_064116.png",
+          "error": ""
+        },
+        {
+          "site": "Cart_Nissco",
+          "url": "https://cart.nissco.com/",
+          "status": "PASS",
+          "duration_seconds": 32.25,
+          "checks": [
+            "selector:.container_content"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Cart_Nissco_pass_20260716_064115.png",
+          "error": ""
+        },
+        {
+          "site": "AHFP_OLD_SITE",
+          "url": "https://portal.aheadforprofits.com/AHFPWEB/#/login",
+          "status": "PASS",
+          "duration_seconds": 77.51,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.img-avatar",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\AHFP_OLD_SITE_pass_20260716_064207.png",
+          "error": ""
+        },
+        {
+          "site": "SB_AHFP_LCMS",
+          "url": "http://sb2.aheadforprofits.com/angular19/login",
+          "status": "PASS",
+          "duration_seconds": 57.17,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.generalDashboardCardBox",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\SB_AHFP_LCMS_pass_20260716_064138.png",
+          "error": ""
+        },
+        {
+          "site": "LIVE_AHFP_LCMS",
+          "url": "https://lcms.aheadforprofits.com/login",
+          "status": "PASS",
+          "duration_seconds": 30.71,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.generalDashboardCardBox",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\LIVE_AHFP_LCMS_pass_20260716_064118.png",
+          "error": ""
+        },
+        {
+          "site": "Connected Commerce",
+          "url": "https://connectedcommerce.net/",
+          "status": "PASS",
+          "duration_seconds": 25.49,
+          "checks": [
+            "selector:.top-header"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Connected_Commerce_pass_20260716_064114.png",
+          "error": ""
+        },
+        {
+          "site": "Connected Ventures",
+          "url": "https://connectedventures.net/",
+          "status": "PASS",
+          "duration_seconds": 43.7,
+          "checks": [
+            "selector:.logo-area"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Connected_Ventures_pass_20260716_064121.png",
+          "error": ""
+        },
+        {
+          "site": "Terminal 68 ",
+          "url": "https://terminal68.com/",
+          "status": "PASS",
+          "duration_seconds": 52.88,
+          "checks": [
+            "selector:.web_container"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Terminal_68_pass_20260716_064108.png",
+          "error": ""
+        },
+        {
+          "site": "SB_HostDry",
+          "url": "http://sandbox.hostdry.com/",
+          "status": "PASS",
+          "duration_seconds": 53.51,
+          "checks": [
+            "selector:.navbar-brand"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\SB_HostDry_pass_20260716_064109.png",
+          "error": ""
+        },
+        {
+          "site": "Service_Channel_LIVE",
+          "url": "https://login.servicechannel.com/",
+          "status": "PASS",
+          "duration_seconds": 53.0,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.css-45a2ri",
+            "login_url_contains:/ProviderAlp/Index"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Service_Channel_LIVE_pass_20260716_064120.png",
+          "error": ""
+        }
+      ]
+    },
+    {
+      "executed_at": "2026-07-16T06:49:00",
+      "total": 25,
+      "passed": 25,
+      "failed": 0,
+      "results": [
+        {
+          "site": "CRE_SB ",
+          "url": "http://sb2.connectedservices.com/sign-in",
+          "status": "PASS",
+          "duration_seconds": 54.09,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:#sidebar",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\CRE_SB_pass_20260716_064705.png",
+          "error": ""
+        },
+        {
+          "site": "Service_Channel_SB",
+          "url": "https://sb2login.servicechannel.com/",
+          "status": "PASS",
+          "duration_seconds": 62.32,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.css-45a2ri",
+            "login_url_contains:/ProviderAlp/Index"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Service_Channel_SB_pass_20260716_064707.png",
+          "error": ""
+        },
+        {
+          "site": "Connected_Money",
+          "url": "https://www.connectedmoney.com/solutions",
+          "status": "PASS",
+          "duration_seconds": 60.79,
+          "checks": [
+            "selector:.variety_payment"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Connected_Money_pass_20260716_064704.png",
+          "error": ""
+        },
+        {
+          "site": "Vonschrader",
+          "url": "https://www.vonschrader.com/",
+          "status": "PASS",
+          "duration_seconds": 54.59,
+          "checks": [
+            "selector:.vc_single_image-img"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Vonschrader_pass_20260716_064708.png",
+          "error": ""
+        },
+        {
+          "site": "HomeStarPro",
+          "url": "https://www.homestarpro.com/",
+          "status": "PASS",
+          "duration_seconds": 17.04,
+          "checks": [
+            "page_loaded"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HomeStarPro_pass_20260716_064652.png",
+          "error": ""
+        },
+        {
+          "site": "Nissco_Main_Live",
+          "url": "https://nissco.com/login",
+          "status": "PASS",
+          "duration_seconds": 81.31,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.content_sec",
+            "login_url_contains:/admin/globals"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Nissco_Main_Live_pass_20260716_064744.png",
+          "error": ""
+        },
+        {
+          "site": "CRE_LIVE ",
+          "url": "https://ivr.connectedservices.com/sign-in",
+          "status": "PASS",
+          "duration_seconds": 89.37,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:#sidebar",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\CRE_LIVE_pass_20260716_064806.png",
+          "error": ""
+        },
+        {
+          "site": "ConnectedServices",
+          "url": "https://www.connectedservices.com/",
+          "status": "PASS",
+          "duration_seconds": 81.29,
+          "checks": [
+            "selector:.logo-area"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\ConnectedServices_pass_20260716_064744.png",
+          "error": ""
+        },
+        {
+          "site": "SB_NISSCO_EVENT",
+          "url": "https://events.nissco.com/demo/home",
+          "status": "PASS",
+          "duration_seconds": 42.49,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.nav-item.dropdown",
+            "login_url_contains:/admin-event-listing"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\SB_NISSCO_EVENT_pass_20260716_064855.png",
+          "error": ""
+        },
+        {
+          "site": "LIVE_NISSCO_EVENT",
+          "url": "https://events.nissco.com/home",
+          "status": "PASS",
+          "duration_seconds": 36.63,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.nav-item.dropdown",
+            "login_url_contains:/admin-event-listing"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\LIVE_NISSCO_EVENT_pass_20260716_064853.png",
+          "error": ""
+        },
+        {
+          "site": "Racine",
+          "url": "http://time.racineintl.com/sign-in",
+          "status": "PASS",
+          "duration_seconds": 36.74,
+          "checks": [
+            "selector:#mat-input-0"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Racine_pass_20260716_064821.png",
+          "error": ""
+        },
+        {
+          "site": "Nissco_Main_SB",
+          "url": "http://sandbox.nissco.com/angular13/login",
+          "status": "PASS",
+          "duration_seconds": 34.48,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.content_sec",
+            "login_url_contains:/admin/globals"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Nissco_Main_SB_pass_20260716_064703.png",
+          "error": ""
+        },
+        {
+          "site": "HD_ADMIN_SB",
+          "url": "http://sb.hostdry.com/hd-admin/sign-in",
+          "status": "PASS",
+          "duration_seconds": 22.35,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.right_content",
+            "login_url_contains:/admin/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HD_ADMIN_SB_pass_20260716_064657.png",
+          "error": ""
+        },
+        {
+          "site": "HD_ADMIN_LIVE",
+          "url": "https://hostdry.com/hd-admin/sign-in",
+          "status": "PASS",
+          "duration_seconds": 55.41,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.right_content",
+            "login_url_contains:/admin/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HD_ADMIN_LIVE_pass_20260716_064704.png",
+          "error": ""
+        },
+        {
+          "site": "HostDry_SB",
+          "url": "http://sb.hostdry.com/",
+          "status": "PASS",
+          "duration_seconds": 81.63,
+          "checks": [
+            "selector:#rev_slider_3_1_forcefullwidth"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HostDry_SB_pass_20260716_064744.png",
+          "error": ""
+        },
+        {
+          "site": "HostDry_LIVE",
+          "url": "https://hostdry.com/",
+          "status": "PASS",
+          "duration_seconds": 83.11,
+          "checks": [
+            "selector:#rev_slider_3_1_forcefullwidth"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\HostDry_LIVE_pass_20260716_064744.png",
+          "error": ""
+        },
+        {
+          "site": "Cart_Nissco",
+          "url": "https://cart.nissco.com/",
+          "status": "PASS",
+          "duration_seconds": 54.02,
+          "checks": [
+            "selector:.container_content"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Cart_Nissco_pass_20260716_064704.png",
+          "error": ""
+        },
+        {
+          "site": "AHFP_OLD_SITE",
+          "url": "https://portal.aheadforprofits.com/AHFPWEB/#/login",
+          "status": "PASS",
+          "duration_seconds": 92.87,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.img-avatar",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\AHFP_OLD_SITE_pass_20260716_064811.png",
+          "error": ""
+        },
+        {
+          "site": "SB_AHFP_LCMS",
+          "url": "http://sb2.aheadforprofits.com/angular19/login",
+          "status": "PASS",
+          "duration_seconds": 55.56,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.generalDashboardCardBox",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\SB_AHFP_LCMS_pass_20260716_064705.png",
+          "error": ""
+        },
+        {
+          "site": "LIVE_AHFP_LCMS",
+          "url": "https://lcms.aheadforprofits.com/login",
+          "status": "PASS",
+          "duration_seconds": 62.15,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.generalDashboardCardBox",
+            "login_url_contains:/dashboard"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\LIVE_AHFP_LCMS_pass_20260716_064713.png",
+          "error": ""
+        },
+        {
+          "site": "Connected Commerce",
+          "url": "https://connectedcommerce.net/",
+          "status": "PASS",
+          "duration_seconds": 60.64,
+          "checks": [
+            "selector:.top-header"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Connected_Commerce_pass_20260716_064709.png",
+          "error": ""
+        },
+        {
+          "site": "Connected Ventures",
+          "url": "https://connectedventures.net/",
+          "status": "PASS",
+          "duration_seconds": 62.08,
+          "checks": [
+            "selector:.logo-area"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Connected_Ventures_pass_20260716_064715.png",
+          "error": ""
+        },
+        {
+          "site": "Terminal 68 ",
+          "url": "https://terminal68.com/",
+          "status": "PASS",
+          "duration_seconds": 82.87,
+          "checks": [
+            "selector:.web_container"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Terminal_68_pass_20260716_064743.png",
+          "error": ""
+        },
+        {
+          "site": "SB_HostDry",
+          "url": "http://sandbox.hostdry.com/",
+          "status": "PASS",
+          "duration_seconds": 62.13,
+          "checks": [
+            "selector:.navbar-brand"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\SB_HostDry_pass_20260716_064657.png",
+          "error": ""
+        },
+        {
+          "site": "Service_Channel_LIVE",
+          "url": "https://login.servicechannel.com/",
+          "status": "PASS",
+          "duration_seconds": 23.41,
+          "checks": [
+            "page_loaded",
+            "login_submitted",
+            "login_selector:.css-45a2ri",
+            "login_url_contains:/ProviderAlp/Index"
+          ],
+          "screenshot": "C:\\Users\\Ranji\\Ranjith\\AHFP\\Daily_Websites_Check\\Daily_WebSites_Check\\artifacts\\screenshots\\Service_Channel_LIVE_pass_20260716_064702.png",
+          "error": ""
+        }
+      ]
     }
   ]
 }

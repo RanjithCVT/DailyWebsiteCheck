@@ -89,6 +89,7 @@ def _build_html(path: Path, runs: list[dict[str, Any]], latest_run: dict[str, An
 		url = escape(str(item.get("url", "")))
 		status_raw = str(item.get("status", "")).upper()
 		status = "PASS" if status_raw == "PASS" else status_raw if status_raw else "FAIL"
+		status_class = "pass" if status == "PASS" else "fail" if status == "FAIL" else "other"
 		duration = escape(str(item.get("duration_seconds", "")))
 		error_text = escape(str(item.get("error", "")))
 		screenshot = _normalize_screenshot_path(str(item.get("screenshot", "")), path)
@@ -97,7 +98,7 @@ def _build_html(path: Path, runs: list[dict[str, Any]], latest_run: dict[str, An
 			"<tr>"
 			f"<td>{site}</td>"
 			f"<td><a href=\"{url}\" target=\"_blank\">{url}</a></td>"
-			f"<td>{status}</td>"
+			f"<td><span class=\"status-badge {status_class}\">{status}</span></td>"
 			f"<td>{duration}</td>"
 			f"<td>{error_text or '-'}</td>"
 			f"<td>{screenshot_cell}</td>"
@@ -238,6 +239,20 @@ def _build_html(path: Path, runs: list[dict[str, Any]], latest_run: dict[str, An
 		.badge.failed {{ color: #b91c1c; border-color: #fda4af; background: #fff1f2; }}
 		.badge.error {{ color: #b45309; border-color: #fcd34d; background: #fffbeb; }}
 		.badge.cancelled {{ color: #6b7280; border-color: #d1d5db; background: #f3f4f6; }}
+		.status-badge {{
+			display: inline-block;
+			min-width: 54px;
+			padding: 4px 10px;
+			text-align: center;
+			border-radius: 999px;
+			color: #ffffff;
+			font-weight: 700;
+			font-size: 12px;
+			line-height: 1.2;
+		}}
+		.status-badge.pass {{ background: #16a34a; }}
+		.status-badge.fail {{ background: #dc2626; }}
+		.status-badge.other {{ background: #6b7280; }}
 		.details {{
 			margin-top: 18px;
 		}}
