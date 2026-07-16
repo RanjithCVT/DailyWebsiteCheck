@@ -81,17 +81,24 @@ jobs:
           if-no-files-found: warn
 
       - name: Send email with HTML report
-        if: always() && secrets.SMTP_HOST != '' && secrets.SMTP_USERNAME != '' && secrets.SMTP_PASSWORD != '' && secrets.REPORT_TO_EMAIL != ''
+        if: always() && env.SMTP_HOST != '' && env.SMTP_USERNAME != '' && env.SMTP_PASSWORD != '' && env.REPORT_TO_EMAIL != ''
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          REPORT_TO_EMAIL: ${{ secrets.REPORT_TO_EMAIL }}
+          REPORT_FROM_EMAIL: ${{ secrets.REPORT_FROM_EMAIL }}
         uses: dawidd6/action-send-mail@v3
         with:
-          server_address: ${{ secrets.SMTP_HOST }}
-          server_port: ${{ secrets.SMTP_PORT || '587' }}
+          server_address: ${{ env.SMTP_HOST }}
+          server_port: ${{ env.SMTP_PORT != '' && env.SMTP_PORT || '587' }}
           secure: false
-          username: ${{ secrets.SMTP_USERNAME }}
-          password: ${{ secrets.SMTP_PASSWORD }}
+          username: ${{ env.SMTP_USERNAME }}
+          password: ${{ env.SMTP_PASSWORD }}
           subject: Daily Website Monitor - ${{ github.repository }} - Run #${{ github.run_number }}
-          to: ${{ secrets.REPORT_TO_EMAIL }}
-          from: ${{ secrets.REPORT_FROM_EMAIL || secrets.SMTP_USERNAME }}
+          to: ${{ env.REPORT_TO_EMAIL }}
+          from: ${{ env.REPORT_FROM_EMAIL != '' && env.REPORT_FROM_EMAIL || env.SMTP_USERNAME }}
           body: |
             Daily Website Monitor execution completed.
 
