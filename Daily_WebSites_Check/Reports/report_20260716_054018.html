@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Website Monitor Report</title>
+	<style>
+		:root {
+			--bg: #f3f4f6;
+			--panel: #ffffff;
+			--line: #d1d5db;
+			--text: #202124;
+			--muted: #6b7280;
+			--passed: #2db55d;
+			--failed: #e11d2e;
+			--error: #f59e0b;
+			--cancelled: #bdbdbd;
+		}
+		* { box-sizing: border-box; }
+		body {
+			margin: 0;
+			font-family: "Segoe UI", Tahoma, sans-serif;
+			background: var(--bg);
+			color: var(--text);
+			padding: 20px;
+		}
+		.panel {
+			max-width: 980px;
+			margin: 0 auto;
+			background: var(--panel);
+			border: 1px solid var(--line);
+			border-radius: 14px;
+			padding: 18px;
+		}
+		.header {
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			gap: 10px;
+			flex-wrap: wrap;
+		}
+		h2 {
+			margin: 0;
+			font-size: 36px;
+		}
+		.header-actions a {
+			text-decoration: none;
+			border: 1px solid var(--line);
+			padding: 8px 12px;
+			border-radius: 10px;
+			color: var(--text);
+			font-weight: 600;
+		}
+		.sub {
+			margin-top: 6px;
+			color: var(--muted);
+			font-size: 14px;
+		}
+		.chart-wrap {
+			display: grid;
+			place-items: center;
+			padding: 14px 0 10px;
+		}
+		.donut {
+			width: 188px;
+			height: 188px;
+			border-radius: 50%;
+			background: conic-gradient(
+				var(--passed) 0 100%,
+				var(--failed) 100% 100%,
+				var(--error) 100% 100%,
+				var(--cancelled) 100% 100%
+			);
+			position: relative;
+		}
+		.donut::after {
+			content: "";
+			position: absolute;
+			inset: 42px;
+			background: var(--panel);
+			border-radius: 50%;
+		}
+		.legend {
+			display: flex;
+			gap: 18px;
+			justify-content: center;
+			flex-wrap: wrap;
+			margin: 8px 0 16px;
+		}
+		.legend-item {
+			display: flex;
+			align-items: center;
+			gap: 6px;
+			font-size: 18px;
+		}
+		.dot { width: 10px; height: 10px; border-radius: 2px; }
+		.dot.passed { background: var(--passed); }
+		.dot.failed { background: var(--failed); }
+		.dot.error { background: var(--error); }
+		.dot.cancelled { background: var(--cancelled); }
+		table {
+			width: 100%;
+			border-collapse: collapse;
+			font-size: 18px;
+			border: 1px solid var(--line);
+			border-radius: 10px;
+			overflow: hidden;
+		}
+		th, td {
+			padding: 10px 14px;
+			border-bottom: 1px solid var(--line);
+			text-align: left;
+		}
+		th {
+			background: #f8fafc;
+			font-weight: 600;
+		}
+		.badge {
+			display: inline-flex;
+			align-items: center;
+			justify-content: center;
+			min-width: 44px;
+			padding: 3px 10px;
+			border-radius: 10px;
+			font-weight: 700;
+			border: 1px solid;
+		}
+		.badge.passed { color: #15803d; border-color: #86efac; background: #f0fdf4; }
+		.badge.failed { color: #b91c1c; border-color: #fda4af; background: #fff1f2; }
+		.badge.error { color: #b45309; border-color: #fcd34d; background: #fffbeb; }
+		.badge.cancelled { color: #6b7280; border-color: #d1d5db; background: #f3f4f6; }
+		.details {
+			margin-top: 18px;
+		}
+		.details h3 {
+			margin: 0 0 8px;
+			font-size: 20px;
+		}
+		.details table { font-size: 14px; }
+		a { color: #0f4c81; }
+		@media (max-width: 720px) {
+			h2 { font-size: 28px; }
+			table { font-size: 14px; }
+			.legend-item { font-size: 14px; }
+		}
+	</style>
+</head>
+<body>
+	<div class="panel">
+		<div class="header">
+			<div>
+				<h2>Test case results by status</h2>
+				<div class="sub">Latest run: 2026-07-16T05:40:18 | Total: 25 | Stored Runs: 58</div>
+			</div>
+			<div class="header-actions"><a href="#details">View all</a></div>
+		</div>
+
+		<div class="chart-wrap"><div class="donut" aria-label="Status chart"></div></div>
+
+		<div class="legend">
+			<div class="legend-item"><span class="dot passed"></span> Passed</div>
+			<div class="legend-item"><span class="dot failed"></span> Failed</div>
+			<div class="legend-item"><span class="dot error"></span> Error</div>
+			<div class="legend-item"><span class="dot cancelled"></span> Cancelled</div>
+		</div>
+
+		<table>
+			<thead>
+				<tr>
+					<th>Test status</th>
+					<th>Percentage</th>
+					<th>Total number</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr><td>Passed</td><td>100%</td><td><span class="badge passed">25</span></td></tr>
+				<tr><td>Failed</td><td>0%</td><td><span class="badge failed">0</span></td></tr>
+				<tr><td>Error</td><td>0%</td><td><span class="badge error">0</span></td></tr>
+				<tr><td>Cancelled</td><td>0%</td><td><span class="badge cancelled">0</span></td></tr>
+			</tbody>
+		</table>
+
+		<div class="details" id="details">
+			<h3>Website details</h3>
+			<table>
+				<thead>
+					<tr>
+						<th>Site</th>
+						<th>URL</th>
+						<th>Status</th>
+						<th>Duration (s)</th>
+						<th>Error</th>
+						<th>Screenshot</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr><td>CRE_SB </td><td><a href="http://sb2.connectedservices.com/sign-in" target="_blank">http://sb2.connectedservices.com/sign-in</a></td><td>PASS</td><td>36.68</td><td>-</td><td><a href="file:///C:/Users/Ranji/Ranjith/AHFP/Daily_Websites_Check/Daily_WebSites_Check/artifacts/screenshots/CRE_SB_pass_20260716_053956.png" target="_blank">View</a></td></tr><tr><td>Service_Channel_SB</td><td><a href="https://sb2login.servicechannel.com/" target="_blank">https://sb2login.servicechannel.com/</a></td><td>PASS</td><td>55.41</td><td>-</td><td><a href="file:///C:/Users/Ranji/Ranjith/AHFP/Daily_Websites_Check/Daily_WebSites_Check/artifacts/screenshots/Service_Channel_SB_pass_20260716_054017.png" target="_blank">View</a></td></tr><tr><td>Connected_Money</td><td><a href="https://www.connectedmoney.com/solutions" target="_blank">https://www.connectedmoney.com/solutions</a></td><td>PASS</td><td>46.93</td><td>-</td><td><a href="file:///C:/Users/Ranji/Ranjith/AHFP/Daily_Websites_Check/Daily_WebSites_Check/artifacts/screenshots/Connected_Money_pass_20260716_053958.png" target="_blank">View</a></td></tr><tr><td>Vonschrader</td><td><a href="https://www.vonschrader.com/" target="_blank">https://www.vonschrader.com/</a></td><td>PASS</td><td>38.71</td><td>-</td><td><a href="file:///C:/Users/Ranji/Ranjith/AHFP/Daily_Websites_Check/Daily_WebSites_Check/artifacts/screenshots/Vonschrader_pass_20260716_053957.png" target="_blank">View</a></td></tr><tr><td>HomeStarPro</td><td><a href="https://www.homestarpro.com/" target="_blank">https://www.homestarpro.com/</a></td><td>PASS</td><td>4.99</td><td>-</td><td><a href="file:///C:/Users/Ranji/Ranjith/AHFP/Daily_Websites_Check/Daily_WebSites_Check/artifacts/screenshots/HomeStarPro_pass_20260716_053926.png" target="_blank">View</a></td></tr><tr><td>Nissco_Main_Live</td><td><a href="https://nissco.com/login" target="_blank">https://nissco.com/login</a></td><td>PASS</td><td>42.57</td><td>-</td><td><a href="file:///C:/Users/Ranji/Ranjith/AHFP/Daily_Websites_Check/Daily_WebSites_Check/artifacts/screenshots/Nissco_Main_Live_pass_20260716_053958.png" target="_blank">View</a></td></tr><tr><td>CRE_LIVE </td><td><a href="https://ivr.connectedservices.com/sign-in" target="_blank">https://ivr.connectedservices.com/sign-in</a></td><td>PASS</td><td>28.01</td><td>-</td><td><a href="file:///C:/Users/Ranji/Ranjith/AHFP/Daily_Websites_Check/Daily_WebSites_Check/artifacts/screenshots/CRE_LIVE_pass_20260716_053946.png" target="_blank">View</a></td></tr><tr><td>ConnectedServices</td><td><a href="https://www.connectedservices.com/" target="_blank">https://www.connectedservices.com/</a></td><td>PASS</td><td>46.29</td><td>-</td><td><a href="file:///C:/Users/Ranji/Ranjith/AHFP/Daily_Websites_Check/Daily_WebSites_Check/artifacts/screenshots/ConnectedServices_pass_20260716_053959.png" target="_blank">View</a></td></tr><tr><td>SB_NISSCO_EVENT</td><td><a href="https://events.nissco.com/demo/home" target="_blank">https://events.nissco.com/demo/home</a></td><td>PASS</td><td>50.84</td><td>-</td><td><a href="file:///C:/Users/Ranji/Ranjith/AHFP/Daily_Websites_Check/Daily_WebSites_Check/artifacts/screenshots/SB_NISSCO_EVENT_pass_20260716_054012.png" target="_blank">View</a></td></tr><tr><td>LIVE_NISSCO_EVENT</td><td><a href="https://events.nissco.com/home" target="_blank">https://events.nissco.com/home</a></td><td>PASS</td><td>50.59</td><td>-</td><td><a href="file:///C:/Users/Ranji/Ranjith/AHFP/Daily_Websites_Check/Daily_WebSites_Check/artifacts/screenshots/LIVE_NISSCO_EVENT_pass_20260716_054012.png" target="_blank">View</a></td></tr><tr><td>Racine</td><td><a href="http://time.racineintl.com/sign-in" target="_blank">http://time.racineintl.com/sign-in</a></td><td>PASS</td><td>22.68</td><td>-</td><td><a href="file:///C:/Users/Ranji/Ranjith/AHFP/Daily_Websites_Check/Daily_WebSites_Check/artifacts/screenshots/Racine_pass_20260716_053944.png" target="_blank">View</a></td></tr><tr><td>Nissco_Main_SB</td><td><a href="http://sandbox.nissco.com/angular13/login" target="_blank">http://sandbox.nissco.com/angular13/login</a></td><td>PASS</td><td>45.71</td><td>-</td><td><a href="file:///C:/Users/Ranji/Ranjith/AHFP/Daily_Websites_Check/Daily_WebSites_Check/artifacts/screenshots/Nissco_Main_SB_pass_20260716_053959.png" target="_blank">View</a></td></tr><tr><td>HD_ADMIN_SB</td><td><a href="http://sb.hostdry.com/hd-admin/sign-in" target="_blank">http://sb.hostdry.com/hd-admin/sign-in</a></td><td>PASS</td><td>37.62</td><td>-</td><td><a href="file:///C:/Users/Ranji/Ranjith/AHFP/Daily_Websites_Check/Daily_WebSites_Check/artifacts/screenshots/HD_ADMIN_SB_pass_20260716_053957.png" target="_blank">View</a></td></tr><tr><td>HD_ADMIN_LIVE</td><td><a href="https://hostdry.com/hd-admin/sign-in" target="_blank">https://hostdry.com/hd-admin/sign-in</a></td><td>PASS</td><td>37.78</td><td>-</td><td><a href="file:///C:/Users/Ranji/Ranjith/AHFP/Daily_Websites_Check/Daily_WebSites_Check/artifacts/screenshots/HD_ADMIN_LIVE_pass_20260716_053958.png" target="_blank">View</a></td></tr><tr><td>HostDry_SB</td><td><a href="http://sb.hostdry.com/" target="_blank">http://sb.hostdry.com/</a></td><td>PASS</td><td>49.08</td><td>-</td><td><a href="file:///C:/Users/Ranji/Ranjith/AHFP/Daily_Websites_Check/Daily_WebSites_Check/artifacts/screenshots/HostDry_SB_pass_20260716_054009.png" target="_blank">View</a></td></tr><tr><td>HostDry_LIVE</td><td><a href="https://hostdry.com/" target="_blank">https://hostdry.com/</a></td><td>PASS</td><td>46.49</td><td>-</td><td><a href="file:///C:/Users/Ranji/Ranjith/AHFP/Daily_Websites_Check/Daily_WebSites_Check/artifacts/screenshots/HostDry_LIVE_pass_20260716_053959.png" target="_blank">View</a></td></tr><tr><td>Cart_Nissco</td><td><a href="https://cart.nissco.com/" target="_blank">https://cart.nissco.com/</a></td><td>PASS</td><td>26.5</td><td>-</td><td><a href="file:///C:/Users/Ranji/Ranjith/AHFP/Daily_Websites_Check/Daily_WebSites_Check/artifacts/screenshots/Cart_Nissco_pass_20260716_053946.png" target="_blank">View</a></td></tr><tr><td>AHFP_OLD_SITE</td><td><a href="https://portal.aheadforprofits.com/AHFPWEB/#/login" target="_blank">https://portal.aheadforprofits.com/AHFPWEB/#/login</a></td><td>PASS</td><td>37.8</td><td>-</td><td><a href="file:///C:/Users/Ranji/Ranjith/AHFP/Daily_Websites_Check/Daily_WebSites_Check/artifacts/screenshots/AHFP_OLD_SITE_pass_20260716_053958.png" target="_blank">View</a></td></tr><tr><td>SB_AHFP_LCMS</td><td><a href="http://sb2.aheadforprofits.com/angular19/login" target="_blank">http://sb2.aheadforprofits.com/angular19/login</a></td><td>PASS</td><td>36.16</td><td>-</td><td><a href="file:///C:/Users/Ranji/Ranjith/AHFP/Daily_Websites_Check/Daily_WebSites_Check/artifacts/screenshots/SB_AHFP_LCMS_pass_20260716_053950.png" target="_blank">View</a></td></tr><tr><td>LIVE_AHFP_LCMS</td><td><a href="https://lcms.aheadforprofits.com/login" target="_blank">https://lcms.aheadforprofits.com/login</a></td><td>PASS</td><td>35.77</td><td>-</td><td><a href="file:///C:/Users/Ranji/Ranjith/AHFP/Daily_Websites_Check/Daily_WebSites_Check/artifacts/screenshots/LIVE_AHFP_LCMS_pass_20260716_053956.png" target="_blank">View</a></td></tr><tr><td>Connected Commerce</td><td><a href="https://connectedcommerce.net/" target="_blank">https://connectedcommerce.net/</a></td><td>PASS</td><td>19.49</td><td>-</td><td><a href="file:///C:/Users/Ranji/Ranjith/AHFP/Daily_Websites_Check/Daily_WebSites_Check/artifacts/screenshots/Connected_Commerce_pass_20260716_053939.png" target="_blank">View</a></td></tr><tr><td>Connected Ventures</td><td><a href="https://connectedventures.net/" target="_blank">https://connectedventures.net/</a></td><td>PASS</td><td>34.2</td><td>-</td><td><a href="file:///C:/Users/Ranji/Ranjith/AHFP/Daily_Websites_Check/Daily_WebSites_Check/artifacts/screenshots/Connected_Ventures_pass_20260716_053950.png" target="_blank">View</a></td></tr><tr><td>Terminal 68 </td><td><a href="https://terminal68.com/" target="_blank">https://terminal68.com/</a></td><td>PASS</td><td>44.29</td><td>-</td><td><a href="file:///C:/Users/Ranji/Ranjith/AHFP/Daily_Websites_Check/Daily_WebSites_Check/artifacts/screenshots/Terminal_68_pass_20260716_053957.png" target="_blank">View</a></td></tr><tr><td>SB_HostDry</td><td><a href="http://sandbox.hostdry.com/" target="_blank">http://sandbox.hostdry.com/</a></td><td>PASS</td><td>46.99</td><td>-</td><td><a href="file:///C:/Users/Ranji/Ranjith/AHFP/Daily_Websites_Check/Daily_WebSites_Check/artifacts/screenshots/SB_HostDry_pass_20260716_053958.png" target="_blank">View</a></td></tr><tr><td>Service_Channel_LIVE</td><td><a href="https://login.servicechannel.com/" target="_blank">https://login.servicechannel.com/</a></td><td>PASS</td><td>52.94</td><td>-</td><td><a href="file:///C:/Users/Ranji/Ranjith/AHFP/Daily_Websites_Check/Daily_WebSites_Check/artifacts/screenshots/Service_Channel_LIVE_pass_20260716_054013.png" target="_blank">View</a></td></tr>
+				</tbody>
+			</table>
+		</div>
+	</div>
+</body>
+</html>

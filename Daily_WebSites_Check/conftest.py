@@ -67,6 +67,27 @@ def pytest_addoption(parser: pytest.Parser) -> None:
 	)
 	parser.addoption("--base-timeout", action="store", default=60000, type=int, help="Timeout per step in ms.")
 	parser.addoption(
+		"--max-concurrency",
+		action="store",
+		default=6,
+		type=int,
+		help="Maximum number of websites to check concurrently.",
+	)
+	parser.addoption(
+		"--retry-count",
+		action="store",
+		default=1,
+		type=int,
+		help="Retry count for transient website failures.",
+	)
+	parser.addoption(
+		"--retry-delay-ms",
+		action="store",
+		default=1500,
+		type=int,
+		help="Delay between retries in milliseconds.",
+	)
+	parser.addoption(
 		"--screenshot-dir",
 		action="store",
 		default="artifacts/screenshots",
@@ -113,6 +134,9 @@ def settings(pytestconfig: pytest.Config) -> dict[str, Any]:
 		"config_path": _resolve_option_path("--config"),
 		"credentials_path": _resolve_option_path("--credentials-file"),
 		"base_timeout": int(pytestconfig.getoption("--base-timeout")),
+		"max_concurrency": int(pytestconfig.getoption("--max-concurrency")),
+		"retry_count": int(pytestconfig.getoption("--retry-count")),
+		"retry_delay_ms": int(pytestconfig.getoption("--retry-delay-ms")),
 		"screenshot_dir": screenshot_dir,
 		"report_path": report_path,
 		"html_report_path": _resolve_option_path("--html-report-path"),

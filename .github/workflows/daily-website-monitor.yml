@@ -34,14 +34,35 @@ jobs:
           python -m playwright install --with-deps chromium
 
       - name: Create credentials file from GitHub Secret
-        shell: bash
+        env:
+          CREDENTIALS_LOCAL_JSON: ${{ secrets.CREDENTIALS_LOCAL_JSON }}
         run: |
           mkdir -p config
-          printf '%s' "${{ secrets.CREDENTIALS_LOCAL_JSON }}" > config/credentials.local.json
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          raw = os.environ.get("CREDENTIALS_LOCAL_JSON", "")
+          if not raw.strip():
+            raise SystemExit("CREDENTIALS_LOCAL_JSON is empty or missing.")
+
+          try:
+            parsed = json.loads(raw)
+          except json.JSONDecodeError as exc:
+            raise SystemExit(f"CREDENTIALS_LOCAL_JSON is not valid JSON: {exc}")
+
+          if not isinstance(parsed, dict):
+            raise SystemExit("CREDENTIALS_LOCAL_JSON must be a JSON object (key/value map).")
+
+          output_path = Path("config/credentials.local.json")
+          output_path.write_text(json.dumps(parsed, ensure_ascii=True), encoding="utf-8")
+          print(f"Credentials file created at {output_path}")
+          PY
 
       - name: Run website monitor tests
         run: |
-          pytest -q
+          pytest -q --headless --base-timeout 90000 --max-concurrency 5 --retry-count 1 --retry-delay-ms 2000
 
       - name: Find latest timestamped HTML report
         id: latest_report

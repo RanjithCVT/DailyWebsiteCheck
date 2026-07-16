@@ -22,7 +22,7 @@ async def _validate_basic_checks(base_page: BasePage, site: dict[str, Any], time
     checks: list[str] = []
     validate = site.get("validate", {})
 
-    selector = validate.get("selector")
+    selector = str(validate.get("selector", "")).strip()
     if selector:
         visible = await base_page.is_visible(selector, timeout_ms)
         if not visible:
@@ -53,8 +53,8 @@ async def _validate_login(page: Page, site: dict[str, Any], timeout_ms: int) -> 
     checks: list[str] = []
     selectors = site.get("selectors", {})
     credentials = site.get("credentials", {})
-    username = credentials.get("username") or site.get("username", "")
-    password = credentials.get("password") or site.get("password", "")
+    username = str(credentials.get("username") or site.get("username", "")).strip()
+    password = str(credentials.get("password") or site.get("password", "")).strip()
 
     if not username or not password:
         raise ValueError(f"Login is enabled for '{site['name']}' but credentials are missing.")
@@ -64,7 +64,7 @@ async def _validate_login(page: Page, site: dict[str, Any], timeout_ms: int) -> 
     checks.append("login_submitted")
 
     success = site.get("success", {})
-    success_selector = success.get("selector")
+    success_selector = str(success.get("selector", "")).strip()
     success_url_contains = success.get("url_contains")
     success_title_contains = success.get("title_contains")
 
@@ -138,6 +138,51 @@ async def _run_site_check(
     return result
 
 
+async def _run_site_check_with_retry(
+    context: BrowserContext,
+    site: dict[str, Any],
+    timeout_ms: int,
+    screenshot_dir,
+    logger,
+    retry_count: int,
+    retry_delay_ms: int,
+) -> dict[str, Any]:
+    last_result: dict[str, Any] | None = None
+    attempts = max(1, retry_count + 1)
+
+    for attempt in range(1, attempts + 1):
+        result = await _run_site_check(
+            context=context,
+            site=site,
+            timeout_ms=timeout_ms,
+            screenshot_dir=screenshot_dir,
+            logger=logger,
+        )
+        if result["status"] == "PASS":
+            return result
+
+        last_result = result
+        if attempt < attempts:
+            logger.warning(
+                "RETRY | %s | attempt %s/%s | %s",
+                site["name"],
+                attempt + 1,
+                attempts,
+                result.get("error", "unknown error"),
+            )
+            await asyncio.sleep(max(0, retry_delay_ms) / 1000)
+
+    return last_result or {
+        "site": site["name"],
+        "url": site["url"],
+        "status": "FAIL",
+        "duration_seconds": 0,
+        "checks": [],
+        "screenshot": "",
+        "error": "Unknown error",
+    }
+
+
 def test_all_websites(websites, settings, logger, report_store):
     async def _run_all_sites() -> list[dict[str, Any]]:
         async with async_playwright() as p:
@@ -147,16 +192,21 @@ def test_all_websites(websites, settings, logger, report_store):
             )
             context = await browser.new_context(ignore_https_errors=True)
             try:
-                tasks = [
-                    _run_site_check(
-                        context=context,
-                        site=site,
-                        timeout_ms=settings["base_timeout"],
-                        screenshot_dir=settings["screenshot_dir"],
-                        logger=logger,
-                    )
-                    for site in websites
-                ]
+                semaphore = asyncio.Semaphore(max(1, int(settings["max_concurrency"])))
+
+                async def _run_one(site: dict[str, Any]) -> dict[str, Any]:
+                    async with semaphore:
+                        return await _run_site_check_with_retry(
+                            context=context,
+                            site=site,
+                            timeout_ms=settings["base_timeout"],
+                            screenshot_dir=settings["screenshot_dir"],
+                            logger=logger,
+                            retry_count=settings["retry_count"],
+                            retry_delay_ms=settings["retry_delay_ms"],
+                        )
+
+                tasks = [_run_one(site) for site in websites]
 
                 total_timeout_seconds = max(
                     60,
