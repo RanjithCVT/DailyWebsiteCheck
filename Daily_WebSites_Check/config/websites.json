@@ -1,0 +1,342 @@
+[
+ {
+    "name": "CRE_SB ",
+    "url": "http://sb2.connectedservices.com/sign-in",
+    "enabled": true,
+    "login": true,
+    "selectors": {
+      "username": "#mat-input-0",
+      "password": "#mat-input-1",
+      "submit": "button[type='submit']"
+    },
+    "credentials": {
+      "username": "${CRE_SB_Username}",
+      "password": "${CRE_SB_Password}"
+    },
+    "success": {
+      "url_contains": "/dashboard",
+      "selector": "#sidebar"
+    }
+  },
+{
+    "name": "Service_Channel_SB",
+    "url": "https://sb2login.servicechannel.com/",
+    "enabled": true,
+    "login": true,
+    "selectors": {
+      "username": "#UserName",
+      "password": "#Password",
+      "submit": "#LoginBtn"
+    },
+    "credentials": {
+      "username": "${SC_SB_USERNAME}",
+      "password": "${SC_SB_PASSWORD}"
+    },
+    "success": {
+      "url_contains": "/ProviderAlp/Index",
+      "selector": ".css-45a2ri"
+    }
+  },{
+    "name": "Connected_Money",
+    "url": "https://www.connectedmoney.com/solutions",
+    "enabled": true,
+    "login": false,
+    "validate": {
+      "selector": ".variety_payment"
+    }
+  },{
+    "name": "Vonschrader",
+    "url": "https://www.vonschrader.com/",
+    "enabled": true,
+    "login": false,
+    "validate": {
+      "selector": ".vc_single_image-img "
+    }
+  },{
+    "name": "HomeStarPro",
+    "url": "https://www.homestarpro.com/",
+    "enabled": true,
+    "login": false,
+    "validate": {
+      "selector": ""
+    }
+  },{
+    "name": "Nissco_Main_Live",
+    "url": "https://nissco.com/login",
+    "enabled": true,
+   "login": true,
+    "selectors": {
+      "username": "input[name='email']",
+      "password": "[name='password']",
+      "submit": "button[type='submit']"
+    },
+    "credentials": {
+      "username": "${NM_LIVE_USERNAME}",
+      "password": "${NM_LIVE_PASSWORD}"
+    },
+    "success": {
+      "url_contains": "/admin/globals",
+      "selector": ".content_sec"
+    }
+  }, {
+    "name": "CRE_LIVE ",
+    "url": "https://ivr.connectedservices.com/sign-in",
+    "enabled": true,
+    "login": true,
+    "selectors": {
+      "username": "#mat-input-0",
+      "password": "#mat-input-1",
+      "submit": "button[type='submit']"
+    },
+    "credentials": {
+      "username": "${CRE_LIVE_Username}",
+      "password": "${CRE_LIVE_Password}"
+    },
+    "success": {
+      "url_contains": "/dashboard",
+      "selector": "#sidebar"
+    }
+  },{
+    "name": "ConnectedServices",
+    "url": "https://www.connectedservices.com/",
+    "enabled": true,
+    "login": false,
+    "validate": {
+      "selector": ".logo-area"
+    }
+  }, {
+    "name": "SB_NISSCO_EVENT",
+    "url": "https://events.nissco.com/demo/home",
+    "enabled": true,
+    "login": true,
+    "selectors": {
+      "loginButton":"button:has-text('LOGIN')",
+      "username": "input[placeholder='Email']",
+      "password": "input[placeholder='Password']",
+      "submit": "button[type='submit']"
+    },
+    "credentials": {
+      "username": "${SB_NISSCO_EVENT_Username}",
+      "password": "${SB_NISSCO_EVENT_Password}"
+    },
+    "success": {
+      "url_contains": "/admin-event-listing",
+      "selector": ".nav-item.dropdown"
+    }
+  },{
+    "name": "LIVE_NISSCO_EVENT",
+    "url": "https://events.nissco.com/home",
+    "enabled": true,
+    "login": true,
+    "selectors": {
+      "loginButton":"button:has-text('LOGIN')",
+      "username": "input[placeholder='Email']",
+      "password": "input[placeholder='Password']",
+      "submit": "button[type='submit']"
+    },
+    "credentials": {
+      "username": "${LIVE_NISSCO_EVENT_Username}",
+      "password": "${LIVE_NISSCO_EVENT_Password}"
+    },
+    "success": {
+      "url_contains": "/admin-event-listing",
+      "selector": ".nav-item.dropdown"
+    }
+  }, {
+    "name": "Racine",
+    "url": "http://time.racineintl.com/sign-in",
+    "enabled": true,
+    "login": false,
+    "validate": {
+      "selector": "#mat-input-0"
+    }
+  },
+  {
+    "name": "Nissco_Main_SB",
+    "url": "http://sandbox.nissco.com/angular13/login",
+    "enabled": true,
+   "login": true,
+    "selectors": {
+      "username": "input[name='email']",
+      "password": "[name='password']",
+      "submit": "button[type='submit']"
+    },
+    "credentials": {
+      "username": "${NM_SB_USERNAME}",
+      "password": "${NM_SB_PASSWORD}"
+    },
+    "success": {
+      "url_contains": "/admin/globals",
+      "selector": ".content_sec"
+    }
+  },{
+    "name": "HD_ADMIN_SB",
+    "url": "http://sb.hostdry.com/hd-admin/sign-in",
+    "enabled": true,
+   "login": true,
+    "selectors": {
+      "username": "input[placeholder='Email or Phone']",
+      "password": "input[placeholder='Password']",
+      "submit": "button[type='submit']"
+    },
+    "credentials": {
+      "username": "${HD_Admin_SB_USERNAME}",
+      "password": "${HD_Admin_SB_PASSWORD}"
+    },
+    "success": {
+      "url_contains": "/admin/dashboard",
+      "selector": ".right_content"
+    }
+  },{
+    "name": "HD_ADMIN_LIVE",
+    "url": "https://hostdry.com/hd-admin/sign-in",
+    "enabled": true,
+   "login": true,
+    "selectors": {
+      "username": "input[placeholder='Email or Phone']",
+      "password": "input[placeholder='Password']",
+      "submit": "button[type='submit']"
+    },
+    "credentials": {
+      "username": "${HD_Admin_LIVE_USERNAME}",
+      "password": "${HD_Admin_LIVE_PASSWORD}"
+    },
+    "success": {
+      "url_contains": "/admin/dashboard",
+      "selector": ".right_content"
+    }
+  },{
+    "name": "HostDry_SB",
+    "url": "http://sb.hostdry.com/",
+    "enabled": true,
+    "login": false,
+    "validate": {
+      "selector": "#rev_slider_3_1_forcefullwidth"
+    }
+  },
+  {
+    "name": "HostDry_LIVE",
+    "url": "https://hostdry.com/",
+    "enabled": true,
+    "login": false,
+    "validate": {
+      "selector": "#rev_slider_3_1_forcefullwidth"
+    }
+  },{
+    "name": "Cart_Nissco",
+    "url": "https://cart.nissco.com/",
+    "enabled": true,
+    "login": false,
+    "validate": {
+      "selector": ".container_content"
+    }
+  },{
+    "name": "AHFP_OLD_SITE",
+    "url": "https://portal.aheadforprofits.com/AHFPWEB/#/login",
+    "enabled": true,
+   "login": true,
+    "selectors": {
+      "username": "#username",
+      "password": "input[placeholder='Password']",
+      "submit": "button[type='submit']"
+    },
+    "credentials": {
+    "username": "${AHFP_OLD_SITE_USERNAME}",
+      "password": "${AHFP_OLD_SITE_PASSWORD}"
+    },
+    "success": {
+      "url_contains": "/dashboard",
+      "selector": ".img-avatar"
+    }
+  },{
+    "name": "SB_AHFP_LCMS",
+    "url": "http://sb2.aheadforprofits.com/angular19/login",
+    "enabled": true,
+   "login": true,
+    "selectors": {
+      "username": "input[placeholder='Email / Username']",
+      "password": "input[placeholder='Password']",
+      "submit": "button[type='submit']"
+    },
+    "credentials": {
+    "username": "${SB_AHFP_LCMS_USERNAME}",
+      "password": "${SB_AHFP_LCMS_PASSWORD}"
+    },
+    "success": {
+      "url_contains": "/dashboard",
+      "selector": ".generalDashboardCardBox"
+    }
+  },
+{
+    "name": "LIVE_AHFP_LCMS",
+    "url": "https://lcms.aheadforprofits.com/login",
+    "enabled": true,
+   "login": true,
+    "selectors": {
+      "username": "input[placeholder='Email / Username']",
+      "password": "input[placeholder='Password']",
+      "submit": "button[type='submit']"
+    },
+    "credentials": {
+    "username": "${LIVE_AHFP_LCMS_USERNAME}",
+      "password": "${LIVE_AHFP_LCMS_PASSWORD}"
+    },
+    "success": {
+      "url_contains": "/dashboard",
+      "selector": ".generalDashboardCardBox"
+    }
+  },{
+    "name": "Connected Commerce",
+    "url": "https://connectedcommerce.net/",
+    "enabled": true,
+    "login": false,
+    "validate": {
+      "selector": ".top-header"
+    }
+  }, {
+    "name": "Connected Ventures",
+    "url": "https://connectedventures.net/",
+    "enabled": true,
+    "login": false,
+    "validate": {
+      "selector": ".logo-area"
+    }
+  },{
+    "name": "Terminal 68 ",
+    "url": "https://terminal68.com/",
+    "enabled": true,
+    "login": false,
+    "validate": {
+      "selector": ".web_container"
+    }
+  }, {
+    "name": "SB_HostDry",
+    "url": "http://sandbox.hostdry.com/",
+    "enabled": true,
+    "login": false,
+    "validate": {
+      "selector": ".navbar-brand"
+    }
+  },{
+    "name": "Service_Channel_LIVE",
+    "url": "https://login.servicechannel.com/",
+    "enabled": true,
+    "login": true,
+    "selectors": {
+      "username": "#UserName",
+      "password": "#Password",
+      "submit": "#LoginBtn"
+    },
+    "credentials": {
+      "username": "${SC_LIVE_USERNAME}",
+      "password": "${SC_LIVE_PASSWORD}"
+    },
+    "success": {
+      "url_contains": "/ProviderAlp/Index",
+      "selector": ".css-45a2ri"
+    }
+  }
+
+
+
+]
