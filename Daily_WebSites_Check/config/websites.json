@@ -250,7 +250,7 @@
     }
   },{
     "name": "SB_AHFP_LCMS",
-    "url": "http://sb2.aheadforprofits.com/angular19/login",
+    "url": "http://sb2.ahfp.com/angular19/login",
     "enabled": true,
    "login": true,
     "selectors": {
@@ -269,7 +269,7 @@
   },
 {
     "name": "LIVE_AHFP_LCMS",
-    "url": "https://lcms.aheadforprofits.com/login",
+    "url": "https://lcms.ahfp.com/login",
     "enabled": true,
    "login": true,
     "selectors": {

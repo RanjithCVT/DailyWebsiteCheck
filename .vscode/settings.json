@@ -1,3 +1,10 @@
 {
-    "editor.fontSize": 12
+    "editor.fontSize": 12,
+    "python.defaultInterpreterPath": "${workspaceFolder}/Daily_WebSites_Check/.venv/Scripts/python.exe",
+    "python.testing.pytestEnabled": true,
+    "python.testing.unittestEnabled": false,
+    "python.testing.cwd": "${workspaceFolder}/Daily_WebSites_Check",
+    "python.testing.pytestArgs": [
+        "-q"
+    ]
 }
